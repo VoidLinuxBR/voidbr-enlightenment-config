@@ -3,7 +3,7 @@
 #
 #   voidbr-enlightenment-tweaks
 #   Created: dom 08 nov 2026 15:30:00 -04
-#   Altered: seg 23 nov 2026 02:07:59 -04
+#   Altered: qui 10 dez 2026 15:18:41 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -27,6 +27,8 @@
 #     tinha um botão próprio no fim da página e o Aplicar dizia "Nada mudou").
 #   - v1.4 (2026-11-23): Tela de login aparece também com o voidbr-sddm-themes antigo (com o botão
 #     próprio da aba); antes um parâmetro novo derrubava a aba sem aviso.
+#   - v1.5 (2026-12-10): Textos traduzidos (gettext, domínio voidbr-enlightenment-tweaks):
+#     o app segue o idioma do sistema.
 #
 #   Redistribution and use in source and binary forms, with or without
 #   modification, are permitted provided that the following conditions
@@ -83,10 +85,17 @@ import sys
 import tempfile
 import threading
 
+# Tradução (gettext): textos em pt_BR, traduzidos por
+# /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-enlightenment-tweaks.mo
+import gettext  # noqa: E402
+gettext.bindtextdomain("voidbr-enlightenment-tweaks", "/usr/share/locale")
+gettext.textdomain("voidbr-enlightenment-tweaks")
+_ = gettext.gettext
+
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk, GLib, Gio
 
-VERSAO = "1.4"
+VERSAO = "1.5"
 APP_ID = "org.voidbr.EnlightenmentTweaks"
 
 HOME = os.path.expanduser("~")
@@ -110,53 +119,53 @@ E_PATH = "/org/enlightenment/wm/RemoteObject"
 
 # estilos da barra (o "voidbr" vem do tema complementar voidbr.edj)
 ESTILOS = [
-    ("voidbr", "Ilha VoidBR (flutuante, cantos arredondados)"),
-    ("default", "Padrão do Enlightenment"),
-    ("translucent", "Translúcida"),
-    ("invisible", "Invisível (só os ícones)"),
+    ("voidbr", _("Ilha VoidBR (flutuante, cantos arredondados)")),
+    ("default", _("Padrão do Enlightenment")),
+    ("translucent", _("Translúcida")),
+    ("invisible", _("Invisível (só os ícones)")),
 ]
 # E_Gadcon_Orient: LEFT=3 RIGHT=4 TOP=5 BOTTOM=6
-POSICOES = [(6, "Embaixo"), (5, "Em cima"), (3, "À esquerda"), (4, "À direita")]
+POSICOES = [(6, _("Embaixo")), (5, _("Em cima")), (3, _("À esquerda")), (4, _("À direita"))]
 
 # módulos mostrados (nome, título, dica); só aparecem os instalados
 MODULOS = [
-    ("voidbr", "Central VoidBR", "pílula de Wi-Fi/volume/bateria, central de controle e título da janela "
-                                 "na barra"),
-    ("networkmanager", "Rede (NetworkManager)", "Wi-Fi, cabo e VPN no gadget da barra (E 0.28)"),
-    ("connman", "Rede (ConnMan)", "só para quem usa o connman em vez do NetworkManager"),
-    ("bluez5", "Bluetooth", "adaptadores e dispositivos no gadget da barra"),
-    ("clipboard", "Área de transferência", "histórico do que foi copiado (E 0.28)"),
-    ("tiling", "Mosaico", "janelas lado a lado em todas as áreas de trabalho; Super+Shift+setas move, "
-                           "Super+F deixa a janela flutuando, Super+S troca a divisão"),
-    ("everything", "Everything", "busca de apps, arquivos e janelas (Super+Espaço)"),
-    ("shot", "Captura de tela", "tecla Print"),
-    ("music-control", "Controle de música", "player na barra (MPRIS)"),
-    ("packagekit", "Atualizações", "aviso de atualizações pelo PackageKit"),
-    ("geolocation", "Localização", "indicador de uso da localização"),
+    ("voidbr", _("Central VoidBR"), _("pílula de Wi-Fi/volume/bateria, central de controle e título da janela "
+                                 "na barra")),
+    ("networkmanager", _("Rede (NetworkManager)"), _("Wi-Fi, cabo e VPN no gadget da barra (E 0.28)")),
+    ("connman", _("Rede (ConnMan)"), _("só para quem usa o connman em vez do NetworkManager")),
+    ("bluez5", "Bluetooth", _("adaptadores e dispositivos no gadget da barra")),
+    ("clipboard", _("Área de transferência"), _("histórico do que foi copiado (E 0.28)")),
+    ("tiling", _("Mosaico"), _("janelas lado a lado em todas as áreas de trabalho; Super+Shift+setas move, "
+                           "Super+F deixa a janela flutuando, Super+S troca a divisão")),
+    ("everything", "Everything", _("busca de apps, arquivos e janelas (Super+Espaço)")),
+    ("shot", _("Captura de tela"), _("tecla Print")),
+    ("music-control", _("Controle de música"), _("player na barra (MPRIS)")),
+    ("packagekit", _("Atualizações"), _("aviso de atualizações pelo PackageKit")),
+    ("geolocation", _("Localização"), _("indicador de uso da localização")),
 ]
 
 # nomes amigáveis das ações dos atalhos
 ACOES = {
-    "everything": "Everything (busca)",
-    "menu_show": "Menu",
-    "fileman": "Gerenciador de arquivos",
-    "exec": "Executar",
-    "desk_lock": "Bloquear a tela",
-    "desk_deskshow_toggle": "Mostrar a área de trabalho",
-    "window_close": "Fechar a janela",
-    "window_maximized_toggle": "Maximizar / encaixar",
-    "window_iconic_toggle": "Minimizar",
-    "desk_linear_flip_to": "Ir para a área de trabalho",
-    "window_desk_move_to": "Mandar a janela para a área de trabalho",
-    "desk_flip_by": "Trocar de área de trabalho",
-    "syscon": "Menu de desligar",
-    "winlist": "Alternar janelas",
-    "move_left": "Mosaico: mover a janela para a esquerda",
-    "move_right": "Mosaico: mover a janela para a direita",
-    "move_up": "Mosaico: mover a janela para cima",
-    "move_down": "Mosaico: mover a janela para baixo",
-    "toggle_floating": "Mosaico: janela flutuante / encaixada",
-    "toggle_split_mode": "Mosaico: trocar divisão (horizontal / vertical)",
+    "everything": _("Everything (busca)"),
+    "menu_show": _("Menu"),
+    "fileman": _("Gerenciador de arquivos"),
+    "exec": _("Executar"),
+    "desk_lock": _("Bloquear a tela"),
+    "desk_deskshow_toggle": _("Mostrar a área de trabalho"),
+    "window_close": _("Fechar a janela"),
+    "window_maximized_toggle": _("Maximizar / encaixar"),
+    "window_iconic_toggle": _("Minimizar"),
+    "desk_linear_flip_to": _("Ir para a área de trabalho"),
+    "window_desk_move_to": _("Mandar a janela para a área de trabalho"),
+    "desk_flip_by": _("Trocar de área de trabalho"),
+    "syscon": _("Menu de desligar"),
+    "winlist": _("Alternar janelas"),
+    "move_left": _("Mosaico: mover a janela para a esquerda"),
+    "move_right": _("Mosaico: mover a janela para a direita"),
+    "move_up": _("Mosaico: mover a janela para cima"),
+    "move_down": _("Mosaico: mover a janela para baixo"),
+    "toggle_floating": _("Mosaico: janela flutuante / encaixada"),
+    "toggle_split_mode": _("Mosaico: trocar divisão (horizontal / vertical)"),
 }
 
 # atalhos do mosaico (criados quando o Mosaico é ligado pelo app)
@@ -257,7 +266,7 @@ def eet_gravar(caminho, texto, chave="config"):
             os.remove(novo)
         r = subprocess.run(["eet", "-e", novo, chave, src, "1"], capture_output=True, text=True)
         if r.returncode != 0 or not os.path.isfile(novo):
-            raise RuntimeError(f"eet falhou em {caminho}: {r.stderr.strip()[:200]}")
+            raise RuntimeError(_("eet falhou em %s: %s") % (caminho, r.stderr.strip()[:200]))
         os.chmod(novo, 0o644)
         os.replace(novo, caminho)
     finally:
@@ -331,7 +340,7 @@ def _shelf(txt, n=0):
     if not lista:
         return None
     ini = lista[0]
-    for _ in range(n + 1):
+    for _i in range(n + 1):
         b = _bloco(txt, r'^        group "E_Config_Shelf" struct \{', ini)
         if not b or b[0] >= lista[1]:
             return None
@@ -421,14 +430,14 @@ def atalhos_super(txt):
         nomes = ["Super"] + (["Shift"] if m & 1 else []) + (["Ctrl"] if m & 2 else []) + \
                 (["Alt"] if m & 4 else [])
         t = tecla.group(1)
-        t = {"space": "Espaço", "Left": "←", "Right": "→", "Up": "↑", "Down": "↓"}.get(t, t.upper() if len(t) == 1 else t)
+        t = {"space": _("Espaço"), "Left": "←", "Right": "→", "Up": "↑", "Down": "↓"}.get(t, t.upper() if len(t) == 1 else t)
         descr = ACOES.get(acao.group(1), acao.group(1))
         if par and par.group(1):
             p = par.group(1)
             if acao.group(1) in ("desk_linear_flip_to", "window_desk_move_to"):
                 p = str(int(p.split()[0]) + 1)
             elif acao.group(1) == "window_maximized_toggle":
-                p = {"default left": "metade esquerda", "default right": "metade direita"}.get(p, p)
+                p = {"default left": _("metade esquerda"), "default right": _("metade direita")}.get(p, p)
             descr += f" ({p})"
         saida.append(("+".join(nomes + [t]), descr))
     return saida
@@ -546,7 +555,7 @@ def paletas():
             n = os.path.basename(f)[:-4]
             if n != "empty":
                 nomes.add(n)
-    titulos = {"voidbr": "VoidBR (Tokyo Night)", "default": "Padrão do EFL (cinza)"}
+    titulos = {"voidbr": "VoidBR (Tokyo Night)", "default": _("Padrão do EFL (cinza)")}
     return [(n, titulos.get(n, n.replace("-", " ").title()))
             for n in sorted(nomes, key=lambda x: (x != "voidbr", x != "default", x))]
 
@@ -571,7 +580,7 @@ def temas_gtk():
 
 
 def papeis():
-    lista = [(PAPEL_VOIDBR, "VoidBR (padrão)")] if os.path.isfile(PAPEL_VOIDBR) else []
+    lista = [(PAPEL_VOIDBR, _("VoidBR (padrão)"))] if os.path.isfile(PAPEL_VOIDBR) else []
     for f in sorted(glob.glob(os.path.join(PAPEL_PASTA, "*")), key=str.lower):
         if f.lower().endswith(PAPEL_EXT):
             nome = os.path.splitext(os.path.basename(f))[0].replace("_", " ").replace("-", " ")
@@ -593,13 +602,13 @@ def gerar_papel(origem):
                 glob.glob("/usr/lib/*/enlightenment/utils/enlightenment_wallpaper_gen")
                 if os.access(g, os.X_OK)), None)
     if not gen or not shutil.which("edje_cc"):
-        raise RuntimeError("enlightenment_wallpaper_gen ou edje_cc não encontrado")
+        raise RuntimeError(_("enlightenment_wallpaper_gen ou edje_cc não encontrado"))
     os.makedirs(E_BG, exist_ok=True)
     destino = os.path.join(E_BG, os.path.splitext(os.path.basename(origem))[0] + ".edj")
     r = subprocess.run([gen, "edje_cc", "scale_out", origem, destino, "90"],
                        capture_output=True, text=True)
     if r.returncode != 0 or not os.path.isfile(destino):
-        raise RuntimeError(f"falha ao converter {os.path.basename(origem)}: {r.stderr.strip()[:200]}")
+        raise RuntimeError(_("falha ao converter %s: %s") % (os.path.basename(origem), r.stderr.strip()[:200]))
     return destino
 
 
@@ -696,7 +705,7 @@ def restaurar(base, progresso=lambda _t: None):
     """
     sys_e = os.path.join(SYS_E_CFG, base)
     if not os.path.isfile(os.path.join(sys_e, "e.cfg")):
-        raise RuntimeError(f"perfil \"{base}\" não encontrado em {SYS_E_CFG}")
+        raise RuntimeError(_("perfil \"%s\" não encontrado em %s") % (base, SYS_E_CFG))
     sys_elm = os.path.join(SYS_ELM_CFG, base)
     if not os.path.isfile(os.path.join(sys_elm, "base.cfg")):
         sys_elm = os.path.join(SYS_ELM_CFG, "standard")
@@ -705,13 +714,13 @@ def restaurar(base, progresso=lambda _t: None):
     # com o E rodando, a troca só dá pelo msgbus: gravar o profile.cfg não adianta,
     # porque o E grava o perfil em uso por cima ao sair
     if rodando and e_dbus("Profile", "Get", tipo="(s)") is None:
-        raise RuntimeError("o módulo \"msgbus\" do Enlightenment está desligado. Ligue em "
-                           "Configurações → Módulos → Sistema → Message Bus e tente de novo.")
+        raise RuntimeError(_("o módulo \"msgbus\" do Enlightenment está desligado. Ligue em "
+                           "Configurações → Módulos → Sistema → Message Bus e tente de novo."))
     troca_agora = rodando
     atual = perfil_atual()
     destino = base + "-alt" if (rodando and atual == base) else base
 
-    progresso("📋 Copiando o perfil padrão…")
+    progresso(_("📋 Copiando o perfil padrão…"))
     e_dir = os.path.join(E_CFG, destino)
     elm_dir = os.path.join(ELM_CFG, destino)
     for origem, alvo in ((sys_e, e_dir), (sys_elm, elm_dir)):
@@ -731,7 +740,7 @@ def restaurar(base, progresso=lambda _t: None):
         padrao_brasil(e_dir)
 
     if troca_agora:
-        progresso("🔄 Reiniciando o Enlightenment…")
+        progresso(_("🔄 Reiniciando o Enlightenment…"))
         e_dbus("Profile", "Set", GLib.Variant("(s)", (destino,)), timeout=5000)
     else:
         perfil_gravar(destino)
@@ -742,11 +751,11 @@ def restaurar(base, progresso=lambda _t: None):
 #   aplicar
 # ---------------------------------------------------------------------------
 
-NOMES = {"estilo": "estilo da barra", "posicao": "posição da barra", "tamanho": "tamanho da barra",
-         "ajustar": "largura da barra", "esconder": "esconder a barra", "paleta": "paleta",
-         "icones": "ícones", "gtk_tema": "tema GTK", "escala": "escala", "papel": "papel de parede",
-         "vsync": "vsync", "modulos": "módulos", "dock_tamanho": "tamanho do dock",
-         "dock_esconder": "esconder o dock"}
+NOMES = {"estilo": _("estilo da barra"), "posicao": _("posição da barra"), "tamanho": _("tamanho da barra"),
+         "ajustar": _("largura da barra"), "esconder": _("esconder a barra"), "paleta": _("paleta"),
+         "icones": _("ícones"), "gtk_tema": _("tema GTK"), "escala": _("escala"), "papel": _("papel de parede"),
+         "vsync": "vsync", "modulos": _("módulos"), "dock_tamanho": _("tamanho do dock"),
+         "dock_esconder": _("esconder o dock")}
 
 
 def aplicar(v, antes, progresso=lambda _t: None):
@@ -757,14 +766,14 @@ def aplicar(v, antes, progresso=lambda _t: None):
     rodando = e_rodando()
     if rodando and e_dbus("Profile", "Get", tipo="(s)") is None:
         # a troca de perfil pelo DBus vem do módulo msgbus
-        raise RuntimeError("o módulo \"msgbus\" do Enlightenment está desligado. Ligue em "
-                           "Configurações → Módulos → Sistema → Message Bus e aplique de novo.")
+        raise RuntimeError(_("o módulo \"msgbus\" do Enlightenment está desligado. Ligue em "
+                           "Configurações → Módulos → Sistema → Message Bus e aplique de novo."))
     perfil = perfil_atual()
     destino = perfil_irmao(perfil) if rodando else perfil
 
     papel = v["papel"]
     if "papel" in mudou and papel:
-        progresso("🖼️ Convertendo o papel de parede…")
+        progresso(_("🖼️ Convertendo o papel de parede…"))
         papel = gerar_papel(papel)
 
     # cópia do perfil atual para o perfil irmão (o E grava o atual ao trocar)
@@ -788,7 +797,7 @@ def aplicar(v, antes, progresso=lambda _t: None):
     for f in glob.glob(os.path.join(e_dir, "*.cfg")) + glob.glob(os.path.join(elm_dir, "*.cfg")):
         os.chmod(f, 0o644)
 
-    progresso("✍️ Gravando a configuração…")
+    progresso(_("✍️ Gravando a configuração…"))
     e_cfg = os.path.join(e_dir, "e.cfg")
     e = eet_ler(e_cfg)
     e = shelf_gravar(e, {k: v[k] for k in ("estilo", "posicao", "tamanho", "ajustar", "esconder")})
@@ -830,7 +839,7 @@ def aplicar(v, antes, progresso=lambda _t: None):
     eet_gravar(elm_cfg, elm)
 
     if rodando:
-        progresso("🔄 Reiniciando o Enlightenment…")
+        progresso(_("🔄 Reiniciando o Enlightenment…"))
         e_dbus("Profile", "Set", GLib.Variant("(s)", (destino,)), timeout=5000)
     return [NOMES[k] for k in mudou]
 
@@ -846,8 +855,9 @@ def _escolha(dd, opcoes, valor):
             return
     if opcoes and valor not in (None, ""):
         # valor que não está na lista (ex.: tema removido): mostra mesmo assim
-        opcoes.append((valor, f"{valor} (atual)"))
-        dd.get_model().append(f"{valor} (atual)")
+        rotulo = _("%s (atual)") % valor
+        opcoes.append((valor, rotulo))
+        dd.get_model().append(rotulo)
         dd.set_selected(len(opcoes) - 1)
 
 
@@ -875,9 +885,9 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         self.set_titlebar(cab)
         fonte = Gtk.Box()
         fonte.add_css_class("linked")
-        self.b_menor = Gtk.Button(label="A−", tooltip_text="Diminuir a fonte (Ctrl -)")
-        self.b_escala = Gtk.Button(label="100%", tooltip_text="Tamanho normal (Ctrl 0)")
-        self.b_maior = Gtk.Button(label="A+", tooltip_text="Aumentar a fonte (Ctrl +)")
+        self.b_menor = Gtk.Button(label="A−", tooltip_text=_("Diminuir a fonte (Ctrl -)"))
+        self.b_escala = Gtk.Button(label="100%", tooltip_text=_("Tamanho normal (Ctrl 0)"))
+        self.b_maior = Gtk.Button(label="A+", tooltip_text=_("Aumentar a fonte (Ctrl +)"))
         for b, passo in ((self.b_menor, -1), (self.b_escala, 0), (self.b_maior, 1)):
             b.add_css_class("botao-fonte")
             b.connect("clicked", lambda _b, p=passo: self.mudar_fonte(p))
@@ -885,8 +895,8 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         cab.pack_start(fonte)
 
         menu = Gio.Menu()
-        menu.append("⚙️ Configurações do Enlightenment", "win.config_e")
-        menu.append("ℹ️ Sobre / Créditos", "win.sobre")
+        menu.append(_("⚙️ Configurações do Enlightenment"), "win.config_e")
+        menu.append(_("ℹ️ Sobre / Créditos"), "win.sobre")
         bmenu = Gtk.MenuButton(icon_name="open-menu-symbolic")
         bmenu.set_menu_model(menu)
         cab.pack_end(bmenu)
@@ -913,7 +923,7 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         titulo = Gtk.Label(label="🛠️ VoidBR Enlightenment Tweaks", xalign=0)
         titulo.add_css_class("titulo-app")
         caixa.append(titulo)
-        sub = Gtk.Label(label="Barra em ilha, aparência, papel de parede, módulos e atalhos",
+        sub = Gtk.Label(label=_("Barra em ilha, aparência, papel de parede, módulos e atalhos"),
                         xalign=0)
         sub.add_css_class("subtitulo")
         caixa.append(sub)
@@ -921,10 +931,10 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         self.abas = Gtk.Notebook()
         self.abas.set_vexpand(True)
         self.indice_aba = {}
-        for chave, rotulo, fabrica in (("barra", "🧱 Barra", self._aba_barra),
-                                       ("aparencia", "🎨 Aparência", self._aba_aparencia),
-                                       ("papel", "🖼️ Papel de parede", self._aba_papel),
-                                       ("modulos", "🧩 Módulos e atalhos", self._aba_modulos)):
+        for chave, rotulo, fabrica in (("barra", _("🧱 Barra"), self._aba_barra),
+                                       ("aparencia", _("🎨 Aparência"), self._aba_aparencia),
+                                       ("papel", _("🖼️ Papel de parede"), self._aba_papel),
+                                       ("modulos", _("🧩 Módulos e atalhos"), self._aba_modulos)):
             rolagem = Gtk.ScrolledWindow(hscrollbar_policy=Gtk.PolicyType.NEVER)
             rolagem.set_child(fabrica())
             self.indice_aba[chave] = self.abas.append_page(rolagem, Gtk.Label(label=rotulo))
@@ -940,13 +950,13 @@ class JanelaTweaks(Gtk.ApplicationWindow):
                 self.aba_login = voidbr_sddm_aba.criar_aba(self)
             rolagem.set_child(self.aba_login)
             self.indice_aba["login"] = self.abas.append_page(
-                rolagem, Gtk.Label(label="🔐 Tela de login"))
+                rolagem, Gtk.Label(label=_("🔐 Tela de login")))
             self.abas.set_scrollable(True)
         except ImportError:
             pass  # sem o voidbr-sddm-themes: o app segue sem a aba
         except Exception as erro:  # noqa: BLE001 - erro na aba não derruba o app
             self.aba_login = None
-            print(f"aba Tela de login desligada: {erro}", file=sys.stderr)
+            print(_("aba Tela de login desligada: %s") % erro, file=sys.stderr)
         caixa.append(self.abas)
 
         st = Gtk.Box(orientation=Gtk.Orientation.VERTICAL)
@@ -956,18 +966,18 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         caixa.append(st)
 
         linha = Gtk.Box(spacing=8, halign=Gtk.Align.END)
-        b_e = Gtk.Button(label="🔵 Padrão Enlightenment",
-                         tooltip_text="Volta ao Enlightenment original: barra, tema e cores do "
-                                      "próprio E, sem nada do VoidBR.")
+        b_e = Gtk.Button(label=_("🔵 Padrão Enlightenment"),
+                         tooltip_text=_("Volta ao Enlightenment original: barra, tema e cores do "
+                                      "próprio E, sem nada do VoidBR."))
         b_e.add_css_class("botao-azul")
         b_e.connect("clicked", lambda *_: self.confirmar_restaurar(PERFIL_E))
-        b_voidbr = Gtk.Button(label="↩️ Padrão VoidBR",
-                              tooltip_text="Volta ao visual VoidBR completo: barra e dock em "
-                                           "ilha, central de controle, cores Tokyo Night.")
+        b_voidbr = Gtk.Button(label=_("↩️ Padrão VoidBR"),
+                              tooltip_text=_("Volta ao visual VoidBR completo: barra e dock em "
+                                           "ilha, central de controle, cores Tokyo Night."))
         b_voidbr.add_css_class("botao-laranja")
         b_voidbr.connect("clicked", lambda *_: self.confirmar_restaurar(PERFIL_VOIDBR))
         self.b_restaurar = (b_e, b_voidbr)
-        self.b_aplicar = Gtk.Button(label="✅ Aplicar")
+        self.b_aplicar = Gtk.Button(label=_("✅ Aplicar"))
         self.b_aplicar.add_css_class("botao-verde")
         self.b_aplicar.connect("clicked", self.ao_clicar_aplicar)
         for b in (b_e, b_voidbr, self.b_aplicar):
@@ -1051,68 +1061,68 @@ class JanelaTweaks(Gtk.ApplicationWindow):
     # ----- abas -----
 
     def _aba_barra(self):
-        g = self._grade("Estilo")
-        self.w_estilo = self._lista(g, "Estilo da barra", ESTILOS,
-                                    "Ilha VoidBR: flutua 8 px acima da borda, com cantos arredondados "
-                                    "e fundo translúcido nas cores da paleta.")
-        self._secao(g, "Posição e tamanho")
-        self.w_posicao = self._lista(g, "Posição na tela", POSICOES)
-        self.w_tamanho = self._escala(g, "Altura", 32, 96, 2, " px",
-                                      "Na ilha, 8 px são o espaço transparente até a borda da tela.")
-        self.w_ajustar = self._chave(g, "Só do tamanho do conteúdo",
-                                     "Ligado: a barra fica centralizada, do tamanho dos ícones. "
-                                     "Desligado: ocupa a largura toda da tela.")
-        self.w_esconder = self._chave(g, "Esconder sozinha",
-                                      "A barra some e volta quando o mouse encosta na borda.")
-        self._secao(g, "Dock (aplicativos, embaixo)")
-        self.w_dock_tamanho = self._escala(g, "Altura do dock", 40, 96, 2, " px",
-                                           "Os ícones crescem junto; 8 px são o espaço até a borda.")
-        self.w_dock_esconder = self._chave(g, "Esconder o dock sozinho",
-                                           "O dock some e volta quando o mouse encosta embaixo.")
+        g = self._grade(_("Estilo"))
+        self.w_estilo = self._lista(g, _("Estilo da barra"), ESTILOS,
+                                    _("Ilha VoidBR: flutua 8 px acima da borda, com cantos arredondados "
+                                    "e fundo translúcido nas cores da paleta."))
+        self._secao(g, _("Posição e tamanho"))
+        self.w_posicao = self._lista(g, _("Posição na tela"), POSICOES)
+        self.w_tamanho = self._escala(g, _("Altura"), 32, 96, 2, " px",
+                                      _("Na ilha, 8 px são o espaço transparente até a borda da tela."))
+        self.w_ajustar = self._chave(g, _("Só do tamanho do conteúdo"),
+                                     _("Ligado: a barra fica centralizada, do tamanho dos ícones. "
+                                     "Desligado: ocupa a largura toda da tela."))
+        self.w_esconder = self._chave(g, _("Esconder sozinha"),
+                                      _("A barra some e volta quando o mouse encosta na borda."))
+        self._secao(g, _("Dock (aplicativos, embaixo)"))
+        self.w_dock_tamanho = self._escala(g, _("Altura do dock"), 40, 96, 2, " px",
+                                           _("Os ícones crescem junto; 8 px são o espaço até a borda."))
+        self.w_dock_esconder = self._chave(g, _("Esconder o dock sozinho"),
+                                           _("O dock some e volta quando o mouse encosta embaixo."))
         return g
 
     def _aba_aparencia(self):
-        g = self._grade("Cores e tema")
+        g = self._grade(_("Cores e tema"))
         self.op_paleta = paletas()
-        self.w_paleta = self._lista(g, "Paleta de cores", self.op_paleta,
-                                    "Cores do Enlightenment, dos apps EFL (Terminology, Ephoto…) e da "
-                                    "barra em ilha.")
+        self.w_paleta = self._lista(g, _("Paleta de cores"), self.op_paleta,
+                                    _("Cores do Enlightenment, dos apps EFL (Terminology, Ephoto…) e da "
+                                    "barra em ilha."))
         self.op_icones = temas_icones()
-        self.w_icones = self._lista(g, "Ícones", self.op_icones)
+        self.w_icones = self._lista(g, _("Ícones"), self.op_icones)
         self.op_gtk = temas_gtk()
-        self.w_gtk = self._lista(g, "Tema GTK", self.op_gtk,
-                                 "Visual dos apps GTK (Firefox, Gparted, este app…), aplicado pelo E.")
-        self._secao(g, "Tamanho e desempenho")
-        self.w_escala = self._escala(g, "Escala da interface", 80, 200, 10, "%",
-                                     "Aumenta menus, barra e janelas do E (útil em telas de alta "
-                                     "resolução).")
-        self.w_vsync = self._chave(g, "Sincronizar com a tela (vsync)",
-                                   "Evita o efeito de 'rasgo' ao mover janelas.")
+        self.w_gtk = self._lista(g, _("Tema GTK"), self.op_gtk,
+                                 _("Visual dos apps GTK (Firefox, Gparted, este app…), aplicado pelo E."))
+        self._secao(g, _("Tamanho e desempenho"))
+        self.w_escala = self._escala(g, _("Escala da interface"), 80, 200, 10, "%",
+                                     _("Aumenta menus, barra e janelas do E (útil em telas de alta "
+                                     "resolução)."))
+        self.w_vsync = self._chave(g, _("Sincronizar com a tela (vsync)"),
+                                   _("Evita o efeito de 'rasgo' ao mover janelas."))
         return g
 
     def _aba_papel(self):
-        g = self._grade("Papel de parede")
+        g = self._grade(_("Papel de parede"))
         self.op_papel = papeis()
-        self.w_papel = self._lista(g, "Imagem", self.op_papel,
-                                   f"Imagens de {PAPEL_PASTA} (voidbr-wallpapers). O E só usa .edj: "
-                                   "a imagem escolhida é convertida em ~/.e/e/backgrounds.")
-        botao = Gtk.Button(label="📂 Escolher outra imagem…", halign=Gtk.Align.START)
+        self.w_papel = self._lista(g, _("Imagem"), self.op_papel,
+                                   _("Imagens de %s (voidbr-wallpapers). O E só usa .edj: "
+                                     "a imagem escolhida é convertida em ~/.e/e/backgrounds.") % PAPEL_PASTA)
+        botao = Gtk.Button(label=_("📂 Escolher outra imagem…"), halign=Gtk.Align.START)
         botao.connect("clicked", self.ao_escolher_imagem)
         g.attach(botao, 0, g._linha, 3, 1)
         g._linha += 1
-        self._aviso(g, "Vale para todas as áreas de trabalho e também para a tela de bloqueio.")
+        self._aviso(g, _("Vale para todas as áreas de trabalho e também para a tela de bloqueio."))
         return g
 
     def _aba_modulos(self):
-        g = self._grade("Módulos")
+        g = self._grade(_("Módulos"))
         instalados = modulos_instalados()
         self.w_mod = {}
         for nome, titulo, dica in MODULOS:
             if nome in instalados:
                 self.w_mod[nome] = self._chave(g, titulo, dica)
         if not self.w_mod:
-            self._aviso(g, "Nenhum dos módulos conhecidos foi encontrado.")
-        self._secao(g, "Atalhos com a tecla Super")
+            self._aviso(g, _("Nenhum dos módulos conhecidos foi encontrado."))
+        self._secao(g, _("Atalhos com a tecla Super"))
         self.g_atalhos = g
         self.l_atalhos = []
         return g
@@ -1131,8 +1141,8 @@ class JanelaTweaks(Gtk.ApplicationWindow):
             g.attach(d, 1, linha, 2, 1)
             self.l_atalhos += [t, d]
             linha += 1
-        nota = Gtk.Label(label="Para mudar atalhos: menu ☰ → Configurações do Enlightenment → "
-                               "Entrada → Atalhos de teclado.", xalign=0, wrap=True)
+        nota = Gtk.Label(label=_("Para mudar atalhos: menu ☰ → Configurações do Enlightenment → "
+                               "Entrada → Atalhos de teclado."), xalign=0, wrap=True)
         nota.add_css_class("dica")
         g.attach(nota, 0, linha, 3, 1)
         self.l_atalhos.append(nota)
@@ -1238,9 +1248,11 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         self.mostrar(self.antes)
         self._vigiar()
         rodando = e_rodando()
-        self.status(f"✔ Perfil atual: {perfil_atual()}" +
-                    ("" if rodando else " — o Enlightenment não está rodando: as mudanças valem "
-                                        "no próximo login."))
+        if rodando:
+            self.status(_("✔ Perfil atual: %s") % perfil_atual())
+        else:
+            self.status(_("✔ Perfil atual: %s — o Enlightenment não está rodando: as mudanças "
+                          "valem no próximo login.") % perfil_atual())
 
     def status(self, texto):
         self.label_status.set_text(texto)
@@ -1248,7 +1260,7 @@ class JanelaTweaks(Gtk.ApplicationWindow):
 
     # ----- botões -----
 
-    def ao_clicar_aplicar(self, *_):
+    def ao_clicar_aplicar(self, *_args):
         # a tela de login (aba do voidbr-sddm-themes) vai junto no mesmo Aplicar
         pendente = getattr(self.aba_login, "pendente", None)  # aba antiga não tem
         if pendente is not None and pendente():
@@ -1267,12 +1279,12 @@ class JanelaTweaks(Gtk.ApplicationWindow):
     def confirmar_restaurar(self, base):
         nome = "VoidBR" if base == PERFIL_VOIDBR else "Enlightenment"
         dlg = Gtk.AlertDialog(
-            message=f"Restaurar o padrão {nome}?",
-            detail="O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e "
+            message=_("Restaurar o padrão %s?") % nome,
+            detail=_("O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e "
                    "papel de parede). O perfil atual fica guardado e pode ser escolhido de novo "
                    "em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam "
-                   "abertas.",
-            buttons=["Cancelar", "Restaurar"], cancel_button=0, default_button=1)
+                   "abertas."),
+            buttons=[_("Cancelar"), _("Restaurar")], cancel_button=0, default_button=1)
         dlg.choose(self, None, self._resposta_restaurar, base)
 
     def _resposta_restaurar(self, dlg, res, base):
@@ -1298,10 +1310,10 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         if erro:
             self.status(f"⚠️ {erro}")
         elif agora:
-            self.status(f"✅ Perfil \"{destino}\" restaurado. O Enlightenment está reiniciando.")
+            self.status(_("✅ Perfil \"%s\" restaurado. O Enlightenment está reiniciando.") % destino)
             GLib.timeout_add_seconds(6, self._recarregar_tudo)
         else:
-            self.status(f"✅ Perfil \"{destino}\" restaurado; vale no próximo login.")
+            self.status(_("✅ Perfil \"%s\" restaurado; vale no próximo login.") % destino)
         return False
 
     def _recarregar_tudo(self):
@@ -1314,10 +1326,10 @@ class JanelaTweaks(Gtk.ApplicationWindow):
             self.status(f"⚠️ {erro}")
         elif not feito:
             if not getattr(self.aba_login, "ocupado", False):
-                self.status("ℹ️ Nada mudou.")
+                self.status(_("ℹ️ Nada mudou."))
         else:
-            self.status("✅ Aplicado: " + ", ".join(feito) + ". O Enlightenment reinicia para "
-                        "carregar (as janelas continuam abertas).")
+            self.status(_("✅ Aplicado: %s. O Enlightenment reinicia para carregar "
+                          "(as janelas continuam abertas).") % ", ".join(feito))
             GLib.timeout_add_seconds(6, self._recarregar_depois)
         return False
 
@@ -1328,10 +1340,10 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         self.status(txt)
         return False
 
-    def ao_escolher_imagem(self, *_):
-        dlg = Gtk.FileDialog(title="Imagem do papel de parede", modal=True)
+    def ao_escolher_imagem(self, *_args):
+        dlg = Gtk.FileDialog(title=_("Imagem do papel de parede"), modal=True)
         filtro = Gtk.FileFilter()
-        filtro.set_name("Imagens")
+        filtro.set_name(_("Imagens"))
         for ext in PAPEL_EXT:
             filtro.add_pattern("*" + ext)
             filtro.add_pattern("*" + ext.upper())
@@ -1351,9 +1363,9 @@ class JanelaTweaks(Gtk.ApplicationWindow):
                 _escolha(self.w_papel, self.op_papel, caminho)
         dlg.open(self, None, fim)
 
-    def ao_abrir_config_e(self, *_):
-        self.status("ℹ️ Configurações do Enlightenment: clique na área de trabalho → "
-                    "Configurações → Painel de configurações.")
+    def ao_abrir_config_e(self, *_args):
+        self.status(_("ℹ️ Configurações do Enlightenment: clique na área de trabalho → "
+                    "Configurações → Painel de configurações."))
 
     # ----- fonte do app -----
 
@@ -1385,12 +1397,12 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         except OSError:
             pass
 
-    def ao_clicar_sobre(self, *_):
+    def ao_clicar_sobre(self, *_args):
         sobre = Gtk.AboutDialog(transient_for=self, modal=True)
         sobre.set_program_name("VoidBR Enlightenment Tweaks")
         sobre.set_version(VERSAO)
-        sobre.set_comments("Ajustes do Enlightenment do VoidBR:\nbarra em ilha, aparência, papel "
-                           "de parede,\nmódulos e atalhos.")
+        sobre.set_comments(_("Ajustes do Enlightenment do VoidBR:\nbarra em ilha, aparência, papel "
+                           "de parede,\nmódulos e atalhos."))
         sobre.set_authors(["Vilmar Catafesta <vcatafesta@gmail.com>"])
         sobre.set_copyright("© 2026 Vilmar Catafesta")
         sobre.set_website("https://voidbr.org")
@@ -1422,12 +1434,14 @@ def main():
               "                                   [--padrao-voidbr | --padrao-enlightenment]")
         return 0
     if not shutil.which("eet"):
-        print("eet não encontrado (pacote efl).", file=sys.stderr)
+        print(_("eet não encontrado (pacote efl)."), file=sys.stderr)
         return 1
     if "--padrao-voidbr" in args or "--padrao-enlightenment" in args:
         destino, agora = restaurar(PERFIL_VOIDBR if "--padrao-voidbr" in args else PERFIL_E, print)
-        print(f"Perfil restaurado: {destino}" +
-              ("" if agora else " (vale no próximo login)"))
+        if agora:
+            print(_("Perfil restaurado: %s") % destino)
+        else:
+            print(_("Perfil restaurado: %s (vale no próximo login)") % destino)
         return 0
     aba = None
     if "--aba" in args:

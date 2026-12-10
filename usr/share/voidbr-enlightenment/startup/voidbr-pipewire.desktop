@@ -1,8 +1,17 @@
 [Desktop Entry]
 Type=Application
 Name=PipeWire
-Comment=Starts PipeWire (and, through it, WirePlumber and pipewire-pulse)
-Comment[pt_BR]=Inicia o PipeWire (e, por ele, o WirePlumber e o pipewire-pulse)
+Comment=Inicia o PipeWire (e, por ele, o WirePlumber e o pipewire-pulse)
+Comment[en]=Starts PipeWire (and, through it, WirePlumber and pipewire-pulse)
+Comment[es]=Inicia PipeWire (y, a través de él, WirePlumber y pipewire-pulse)
+Comment[fr]=Démarre PipeWire (et, par lui, WirePlumber et pipewire-pulse)
+Comment[it]=Avvia PipeWire (e, tramite esso, WirePlumber e pipewire-pulse)
+Comment[de]=Startet PipeWire (und darüber WirePlumber und pipewire-pulse)
+Comment[ru]=Запускает PipeWire (а через него WirePlumber и pipewire-pulse)
+Comment[ja]=PipeWire を起動します（そこから WirePlumber と pipewire-pulse も）
+Comment[ko]=PipeWire를 시작합니다 (이를 통해 WirePlumber와 pipewire-pulse도)
+Comment[zh_CN]=启动 PipeWire（并由它启动 WirePlumber 和 pipewire-pulse）
+Comment[zh_TW]=啟動 PipeWire（並由它啟動 WirePlumber 和 pipewire-pulse）
 Exec=voidbr-pipewire-start
 Terminal=false
 NoDisplay=true

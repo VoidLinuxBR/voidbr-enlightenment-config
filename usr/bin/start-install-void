@@ -2,6 +2,7 @@
 # start-install-void - executado no login do Enlightenment
 #  (pela lista de início ~/.e/e/applications/startup/.order; o E não roda
 #   sozinho o /etc/xdg/autostart)
+#  - aplica o teclado do /etc/rc.conf (sessão X11)
 #  - cria/atualiza as pastas do usuário (xdg-user-dirs)
 #  - no live, coloca o atalho do instalador na Área de Trabalho
 #  - deixa o atalho sem +x: executável, o fileman do Enlightenment tenta
@@ -10,6 +11,28 @@
 # LED do teclado
 if [ -e "$HOME/.config/ledkeyboard" ] && command -v change-keyboard-led >/dev/null 2>&1; then
 	change-keyboard-led on
+fi
+
+# Teclado: o /etc/rc.conf manda (XKB_LAYOUT, XKB_MODEL, XKB_VARIANT e
+# XKB_OPTIONS, gravados pelo voidbr-keyboard no boot do live e no void-install).
+# O e.cfg do VoidBR liga o "dont_touch_my_damn_keyboard", para o E não trocar o
+# teclado por cima. Só na sessão X11: no Wayland o setxkbmap não vale.
+if [ "${XDG_SESSION_TYPE:-x11}" != wayland ] && [ -n "$DISPLAY" ] && command -v setxkbmap >/dev/null 2>&1; then
+	rc="${VOIDBR_RC_CONF:-/etc/rc.conf}"
+	xkb_get() { sed -n -E "s/^$1=\"?([^\"]*)\"?.*/\1/p" "$rc" 2>/dev/null | tail -n 1; }
+	xkb_layout=$(xkb_get XKB_LAYOUT)
+	if [ -n "$xkb_layout" ]; then
+		xkb_model=$(xkb_get XKB_MODEL)
+		xkb_variant=$(xkb_get XKB_VARIANT)
+		xkb_options=$(xkb_get XKB_OPTIONS)
+		set -- -layout "$xkb_layout"
+		[ -n "$xkb_model" ] && set -- "$@" -model "$xkb_model"
+		[ -n "$xkb_variant" ] && set -- "$@" -variant "$xkb_variant"
+		# -option sem valor limpa as opções antigas antes de aplicar as do rc.conf
+		set -- "$@" -option ""
+		[ -n "$xkb_options" ] && set -- "$@" -option "$xkb_options"
+		setxkbmap "$@"
+	fi
 fi
 
 # Pastas do usuário (Área de trabalho, Documentos, ...)

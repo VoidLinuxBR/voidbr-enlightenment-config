@@ -1247,7 +1247,7 @@ group "E_Config" struct {
     value "zone_desks_y_count" int: 1;
     value "show_desktop_icons" int: 1;
     value "edge_flip_dragging" int: 1;
-    value "language" string: "pt_BR.UTF-8";
+    value "language" string: "";
     value "window_placement_policy" int: 0;
     value "window_grouping" int: 0;
     value "focus_policy" int: 0;
@@ -1495,7 +1495,7 @@ group "E_Config" struct {
     value "update.check" uchar: 1;
     value "update.later" uchar: 0;
     value "xkb.only_label" int: 0;
-    value "xkb.dont_touch_my_damn_keyboard" uchar: 0;
+    value "xkb.dont_touch_my_damn_keyboard" uchar: 1;
     value "xkb.default_model" string: "default";
     value "xkb.use_cache" uchar: 0;
     value "keyboard.repeat_delay" int: 400;

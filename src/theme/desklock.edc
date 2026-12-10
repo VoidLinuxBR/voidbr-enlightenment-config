@@ -13,7 +13,9 @@
             new y, m, d, yd, wd, hr, mi;
             new Float:s;
             new buf[64], dia[32], mes[32];
-            /* no date() do Embryo a semana começa na segunda (0) */
+            /* no date() do Embryo a semana começa na segunda (0).
+             * A data fica em inglês ("Thursday, December 10"): o script do
+             * tema (Embryo) não sabe o idioma do sistema para traduzir. */
             date(y, m, d, yd, wd, hr, mi, s);
             if (hr < 10) {
                if (mi < 10) snprintf(buf, sizeof(buf), "0%i:0%i", hr, mi);
@@ -23,26 +25,26 @@
                else snprintf(buf, sizeof(buf), "%i:%i", hr, mi);
             }
             set_text(PART:"clock", buf);
-            if (wd == 0) snprintf(dia, sizeof(dia), "segunda-feira");
-            else if (wd == 1) snprintf(dia, sizeof(dia), "terça-feira");
-            else if (wd == 2) snprintf(dia, sizeof(dia), "quarta-feira");
-            else if (wd == 3) snprintf(dia, sizeof(dia), "quinta-feira");
-            else if (wd == 4) snprintf(dia, sizeof(dia), "sexta-feira");
-            else if (wd == 5) snprintf(dia, sizeof(dia), "sábado");
-            else if (wd == 6) snprintf(dia, sizeof(dia), "domingo");
-            if (m == 1) snprintf(mes, sizeof(mes), "janeiro");
-            else if (m == 2) snprintf(mes, sizeof(mes), "fevereiro");
-            else if (m == 3) snprintf(mes, sizeof(mes), "março");
-            else if (m == 4) snprintf(mes, sizeof(mes), "abril");
-            else if (m == 5) snprintf(mes, sizeof(mes), "maio");
-            else if (m == 6) snprintf(mes, sizeof(mes), "junho");
-            else if (m == 7) snprintf(mes, sizeof(mes), "julho");
-            else if (m == 8) snprintf(mes, sizeof(mes), "agosto");
-            else if (m == 9) snprintf(mes, sizeof(mes), "setembro");
-            else if (m == 10) snprintf(mes, sizeof(mes), "outubro");
-            else if (m == 11) snprintf(mes, sizeof(mes), "novembro");
-            else if (m == 12) snprintf(mes, sizeof(mes), "dezembro");
-            snprintf(buf, sizeof(buf), "%s, %i de %s", dia, d, mes);
+            if (wd == 0) snprintf(dia, sizeof(dia), "Monday");
+            else if (wd == 1) snprintf(dia, sizeof(dia), "Tuesday");
+            else if (wd == 2) snprintf(dia, sizeof(dia), "Wednesday");
+            else if (wd == 3) snprintf(dia, sizeof(dia), "Thursday");
+            else if (wd == 4) snprintf(dia, sizeof(dia), "Friday");
+            else if (wd == 5) snprintf(dia, sizeof(dia), "Saturday");
+            else if (wd == 6) snprintf(dia, sizeof(dia), "Sunday");
+            if (m == 1) snprintf(mes, sizeof(mes), "January");
+            else if (m == 2) snprintf(mes, sizeof(mes), "February");
+            else if (m == 3) snprintf(mes, sizeof(mes), "March");
+            else if (m == 4) snprintf(mes, sizeof(mes), "April");
+            else if (m == 5) snprintf(mes, sizeof(mes), "May");
+            else if (m == 6) snprintf(mes, sizeof(mes), "June");
+            else if (m == 7) snprintf(mes, sizeof(mes), "July");
+            else if (m == 8) snprintf(mes, sizeof(mes), "August");
+            else if (m == 9) snprintf(mes, sizeof(mes), "September");
+            else if (m == 10) snprintf(mes, sizeof(mes), "October");
+            else if (m == 11) snprintf(mes, sizeof(mes), "November");
+            else if (m == 12) snprintf(mes, sizeof(mes), "December");
+            snprintf(buf, sizeof(buf), "%s, %s %i", dia, mes, d);
             set_text(PART:"date", buf);
             set_int(tick, timer(60.5 - s, "relogio", 0));
          }

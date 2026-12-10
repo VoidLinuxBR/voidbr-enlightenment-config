@@ -1,0 +1,623 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-enlightenment-tweaks package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-enlightenment-tweaks\n"
+"POT-Creation-Date: 2026-12-10 15:22-0400\n"
+"PO-Revision-Date: 2026-12-10 15:22-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/bin/voidbr-enlightenment-tweaks:122
+msgid "Ilha VoidBR (flutuante, cantos arredondados)"
+msgstr "VoidBR アイランド（フローティング、角丸）"
+
+#: usr/bin/voidbr-enlightenment-tweaks:123
+msgid "Padrão do Enlightenment"
+msgstr "Enlightenment の標準"
+
+#: usr/bin/voidbr-enlightenment-tweaks:124
+msgid "Translúcida"
+msgstr "半透明"
+
+#: usr/bin/voidbr-enlightenment-tweaks:125
+msgid "Invisível (só os ícones)"
+msgstr "非表示（アイコンのみ）"
+
+#: usr/bin/voidbr-enlightenment-tweaks:128
+msgid "Embaixo"
+msgstr "下"
+
+#: usr/bin/voidbr-enlightenment-tweaks:128
+msgid "Em cima"
+msgstr "上"
+
+#: usr/bin/voidbr-enlightenment-tweaks:128
+msgid "À esquerda"
+msgstr "左"
+
+#: usr/bin/voidbr-enlightenment-tweaks:128
+msgid "À direita"
+msgstr "右"
+
+#: usr/bin/voidbr-enlightenment-tweaks:132
+msgid "Central VoidBR"
+msgstr "VoidBR センター"
+
+#: usr/bin/voidbr-enlightenment-tweaks:132
+msgid "pílula de Wi-Fi/volume/bateria, central de controle e título da janela na barra"
+msgstr "バーに Wi-Fi・音量・バッテリーの表示、コントロールセンター、ウィンドウタイトル"
+
+#: usr/bin/voidbr-enlightenment-tweaks:134
+msgid "Rede (NetworkManager)"
+msgstr "ネットワーク (NetworkManager)"
+
+#: usr/bin/voidbr-enlightenment-tweaks:134
+msgid "Wi-Fi, cabo e VPN no gadget da barra (E 0.28)"
+msgstr "バーのガジェットで Wi-Fi・有線・VPN (E 0.28)"
+
+#: usr/bin/voidbr-enlightenment-tweaks:135
+msgid "Rede (ConnMan)"
+msgstr "ネットワーク (ConnMan)"
+
+#: usr/bin/voidbr-enlightenment-tweaks:135
+msgid "só para quem usa o connman em vez do NetworkManager"
+msgstr "NetworkManager の代わりに connman を使う場合のみ"
+
+#: usr/bin/voidbr-enlightenment-tweaks:136
+msgid "adaptadores e dispositivos no gadget da barra"
+msgstr "バーのガジェットでアダプターとデバイス"
+
+#: usr/bin/voidbr-enlightenment-tweaks:137
+msgid "Área de transferência"
+msgstr "クリップボード"
+
+#: usr/bin/voidbr-enlightenment-tweaks:137
+msgid "histórico do que foi copiado (E 0.28)"
+msgstr "コピーした内容の履歴 (E 0.28)"
+
+#: usr/bin/voidbr-enlightenment-tweaks:138
+msgid "Mosaico"
+msgstr "タイル表示"
+
+#: usr/bin/voidbr-enlightenment-tweaks:138
+msgid "janelas lado a lado em todas as áreas de trabalho; Super+Shift+setas move, Super+F deixa a janela flutuando, Super+S troca a divisão"
+msgstr "すべてのワークスペースでウィンドウを並べて表示。Super+Shift+矢印で移動、Super+F でフローティング、Super+S で分割方向を切り替え"
+
+#: usr/bin/voidbr-enlightenment-tweaks:140
+msgid "busca de apps, arquivos e janelas (Super+Espaço)"
+msgstr "アプリ・ファイル・ウィンドウの検索 (Super+Space)"
+
+#: usr/bin/voidbr-enlightenment-tweaks:141
+msgid "Captura de tela"
+msgstr "スクリーンショット"
+
+#: usr/bin/voidbr-enlightenment-tweaks:141
+msgid "tecla Print"
+msgstr "Print キー"
+
+#: usr/bin/voidbr-enlightenment-tweaks:142
+msgid "Controle de música"
+msgstr "音楽コントロール"
+
+#: usr/bin/voidbr-enlightenment-tweaks:142
+msgid "player na barra (MPRIS)"
+msgstr "バーにプレーヤー (MPRIS)"
+
+#: usr/bin/voidbr-enlightenment-tweaks:143
+msgid "Atualizações"
+msgstr "アップデート"
+
+#: usr/bin/voidbr-enlightenment-tweaks:143
+msgid "aviso de atualizações pelo PackageKit"
+msgstr "PackageKit によるアップデートの通知"
+
+#: usr/bin/voidbr-enlightenment-tweaks:144
+msgid "Localização"
+msgstr "位置情報"
+
+#: usr/bin/voidbr-enlightenment-tweaks:144
+msgid "indicador de uso da localização"
+msgstr "位置情報の使用インジケーター"
+
+#: usr/bin/voidbr-enlightenment-tweaks:149
+msgid "Everything (busca)"
+msgstr "Everything（検索）"
+
+#: usr/bin/voidbr-enlightenment-tweaks:150
+msgid "Menu"
+msgstr "メニュー"
+
+#: usr/bin/voidbr-enlightenment-tweaks:151
+msgid "Gerenciador de arquivos"
+msgstr "ファイルマネージャー"
+
+#: usr/bin/voidbr-enlightenment-tweaks:152
+msgid "Executar"
+msgstr "実行"
+
+#: usr/bin/voidbr-enlightenment-tweaks:153
+msgid "Bloquear a tela"
+msgstr "画面をロック"
+
+#: usr/bin/voidbr-enlightenment-tweaks:154
+msgid "Mostrar a área de trabalho"
+msgstr "デスクトップを表示"
+
+#: usr/bin/voidbr-enlightenment-tweaks:155
+msgid "Fechar a janela"
+msgstr "ウィンドウを閉じる"
+
+#: usr/bin/voidbr-enlightenment-tweaks:156
+msgid "Maximizar / encaixar"
+msgstr "最大化 / スナップ"
+
+#: usr/bin/voidbr-enlightenment-tweaks:157
+msgid "Minimizar"
+msgstr "最小化"
+
+#: usr/bin/voidbr-enlightenment-tweaks:158
+msgid "Ir para a área de trabalho"
+msgstr "ワークスペースへ移動"
+
+#: usr/bin/voidbr-enlightenment-tweaks:159
+msgid "Mandar a janela para a área de trabalho"
+msgstr "ウィンドウをワークスペースへ送る"
+
+#: usr/bin/voidbr-enlightenment-tweaks:160
+msgid "Trocar de área de trabalho"
+msgstr "ワークスペースを切り替え"
+
+#: usr/bin/voidbr-enlightenment-tweaks:161
+msgid "Menu de desligar"
+msgstr "電源メニュー"
+
+#: usr/bin/voidbr-enlightenment-tweaks:162
+msgid "Alternar janelas"
+msgstr "ウィンドウを切り替え"
+
+#: usr/bin/voidbr-enlightenment-tweaks:163
+msgid "Mosaico: mover a janela para a esquerda"
+msgstr "タイル表示: ウィンドウを左へ移動"
+
+#: usr/bin/voidbr-enlightenment-tweaks:164
+msgid "Mosaico: mover a janela para a direita"
+msgstr "タイル表示: ウィンドウを右へ移動"
+
+#: usr/bin/voidbr-enlightenment-tweaks:165
+msgid "Mosaico: mover a janela para cima"
+msgstr "タイル表示: ウィンドウを上へ移動"
+
+#: usr/bin/voidbr-enlightenment-tweaks:166
+msgid "Mosaico: mover a janela para baixo"
+msgstr "タイル表示: ウィンドウを下へ移動"
+
+#: usr/bin/voidbr-enlightenment-tweaks:167
+msgid "Mosaico: janela flutuante / encaixada"
+msgstr "タイル表示: フローティング / タイル"
+
+#: usr/bin/voidbr-enlightenment-tweaks:168
+msgid "Mosaico: trocar divisão (horizontal / vertical)"
+msgstr "タイル表示: 分割方向を切り替え（横 / 縦）"
+
+#: usr/bin/voidbr-enlightenment-tweaks:269
+#, python-format
+msgid "eet falhou em %s: %s"
+msgstr "%s で eet が失敗しました: %s"
+
+#: usr/bin/voidbr-enlightenment-tweaks:433
+msgid "Espaço"
+msgstr "Space"
+
+#: usr/bin/voidbr-enlightenment-tweaks:440
+msgid "metade esquerda"
+msgstr "左半分"
+
+#: usr/bin/voidbr-enlightenment-tweaks:440
+msgid "metade direita"
+msgstr "右半分"
+
+#: usr/bin/voidbr-enlightenment-tweaks:558
+msgid "Padrão do EFL (cinza)"
+msgstr "EFL の標準（グレー）"
+
+#: usr/bin/voidbr-enlightenment-tweaks:583
+msgid "VoidBR (padrão)"
+msgstr "VoidBR（標準）"
+
+#: usr/bin/voidbr-enlightenment-tweaks:605
+msgid "enlightenment_wallpaper_gen ou edje_cc não encontrado"
+msgstr "enlightenment_wallpaper_gen または edje_cc が見つかりません"
+
+#: usr/bin/voidbr-enlightenment-tweaks:611
+#, python-format
+msgid "falha ao converter %s: %s"
+msgstr "%s の変換に失敗しました: %s"
+
+#: usr/bin/voidbr-enlightenment-tweaks:708
+#, python-format
+msgid "perfil \"%s\" não encontrado em %s"
+msgstr "プロファイル「%s」が %s に見つかりません"
+
+#: usr/bin/voidbr-enlightenment-tweaks:717
+msgid "o módulo \"msgbus\" do Enlightenment está desligado. Ligue em Configurações → Módulos → Sistema → Message Bus e tente de novo."
+msgstr "Enlightenment の「msgbus」モジュールがオフです。設定 → モジュール → システム → Message Bus でオンにして、もう一度試してください。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:723
+msgid "📋 Copiando o perfil padrão…"
+msgstr "📋 標準プロファイルをコピーしています…"
+
+#: usr/bin/voidbr-enlightenment-tweaks:743 usr/bin/voidbr-enlightenment-tweaks:842
+msgid "🔄 Reiniciando o Enlightenment…"
+msgstr "🔄 Enlightenment を再起動しています…"
+
+#: usr/bin/voidbr-enlightenment-tweaks:754
+msgid "estilo da barra"
+msgstr "バーのスタイル"
+
+#: usr/bin/voidbr-enlightenment-tweaks:754
+msgid "posição da barra"
+msgstr "バーの位置"
+
+#: usr/bin/voidbr-enlightenment-tweaks:754
+msgid "tamanho da barra"
+msgstr "バーのサイズ"
+
+#: usr/bin/voidbr-enlightenment-tweaks:755
+msgid "largura da barra"
+msgstr "バーの幅"
+
+#: usr/bin/voidbr-enlightenment-tweaks:755
+msgid "esconder a barra"
+msgstr "バーを隠す"
+
+#: usr/bin/voidbr-enlightenment-tweaks:755
+msgid "paleta"
+msgstr "パレット"
+
+#: usr/bin/voidbr-enlightenment-tweaks:756
+msgid "ícones"
+msgstr "アイコン"
+
+#: usr/bin/voidbr-enlightenment-tweaks:756
+msgid "tema GTK"
+msgstr "GTK テーマ"
+
+#: usr/bin/voidbr-enlightenment-tweaks:756
+msgid "escala"
+msgstr "倍率"
+
+#: usr/bin/voidbr-enlightenment-tweaks:756
+msgid "papel de parede"
+msgstr "壁紙"
+
+#: usr/bin/voidbr-enlightenment-tweaks:757
+msgid "módulos"
+msgstr "モジュール"
+
+#: usr/bin/voidbr-enlightenment-tweaks:757
+msgid "tamanho do dock"
+msgstr "ドックのサイズ"
+
+#: usr/bin/voidbr-enlightenment-tweaks:758
+msgid "esconder o dock"
+msgstr "ドックを隠す"
+
+#: usr/bin/voidbr-enlightenment-tweaks:769
+msgid "o módulo \"msgbus\" do Enlightenment está desligado. Ligue em Configurações → Módulos → Sistema → Message Bus e aplique de novo."
+msgstr "Enlightenment の「msgbus」モジュールがオフです。設定 → モジュール → システム → Message Bus でオンにして、もう一度適用してください。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:776
+msgid "🖼️ Convertendo o papel de parede…"
+msgstr "🖼️ 壁紙を変換しています…"
+
+#: usr/bin/voidbr-enlightenment-tweaks:800
+msgid "✍️ Gravando a configuração…"
+msgstr "✍️ 設定を保存しています…"
+
+#: usr/bin/voidbr-enlightenment-tweaks:858
+#, python-format
+msgid "%s (atual)"
+msgstr "%s（現在）"
+
+#: usr/bin/voidbr-enlightenment-tweaks:888
+msgid "Diminuir a fonte (Ctrl -)"
+msgstr "文字を小さく (Ctrl -)"
+
+#: usr/bin/voidbr-enlightenment-tweaks:889
+msgid "Tamanho normal (Ctrl 0)"
+msgstr "標準サイズ (Ctrl 0)"
+
+#: usr/bin/voidbr-enlightenment-tweaks:890
+msgid "Aumentar a fonte (Ctrl +)"
+msgstr "文字を大きく (Ctrl +)"
+
+#: usr/bin/voidbr-enlightenment-tweaks:898
+msgid "⚙️ Configurações do Enlightenment"
+msgstr "⚙️ Enlightenment の設定"
+
+#: usr/bin/voidbr-enlightenment-tweaks:899
+msgid "ℹ️ Sobre / Créditos"
+msgstr "ℹ️ このアプリについて / クレジット"
+
+#: usr/bin/voidbr-enlightenment-tweaks:926
+msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
+msgstr "アイランドバー、外観、壁紙、モジュール、ショートカット"
+
+#: usr/bin/voidbr-enlightenment-tweaks:934
+msgid "🧱 Barra"
+msgstr "🧱 バー"
+
+#: usr/bin/voidbr-enlightenment-tweaks:935
+msgid "🎨 Aparência"
+msgstr "🎨 外観"
+
+#: usr/bin/voidbr-enlightenment-tweaks:936
+msgid "🖼️ Papel de parede"
+msgstr "🖼️ 壁紙"
+
+#: usr/bin/voidbr-enlightenment-tweaks:937
+msgid "🧩 Módulos e atalhos"
+msgstr "🧩 モジュールとショートカット"
+
+#: usr/bin/voidbr-enlightenment-tweaks:953
+msgid "🔐 Tela de login"
+msgstr "🔐 ログイン画面"
+
+#: usr/bin/voidbr-enlightenment-tweaks:959
+#, python-format
+msgid "aba Tela de login desligada: %s"
+msgstr "ログイン画面タブを無効化: %s"
+
+#: usr/bin/voidbr-enlightenment-tweaks:969
+msgid "🔵 Padrão Enlightenment"
+msgstr "🔵 Enlightenment の標準"
+
+#: usr/bin/voidbr-enlightenment-tweaks:970
+msgid "Volta ao Enlightenment original: barra, tema e cores do próprio E, sem nada do VoidBR."
+msgstr "元の Enlightenment に戻します。E 本来のバー・テーマ・色で、VoidBR の要素はありません。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:974
+msgid "↩️ Padrão VoidBR"
+msgstr "↩️ VoidBR の標準"
+
+#: usr/bin/voidbr-enlightenment-tweaks:975
+msgid "Volta ao visual VoidBR completo: barra e dock em ilha, central de controle, cores Tokyo Night."
+msgstr "VoidBR の外観に戻します。アイランドのバーとドック、コントロールセンター、Tokyo Night の配色。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:980
+msgid "✅ Aplicar"
+msgstr "✅ 適用"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1064
+msgid "Estilo"
+msgstr "スタイル"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1065
+msgid "Estilo da barra"
+msgstr "バーのスタイル"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1066
+msgid "Ilha VoidBR: flutua 8 px acima da borda, com cantos arredondados e fundo translúcido nas cores da paleta."
+msgstr "VoidBR アイランド: 端から 8 px 浮かび、角丸でパレットの色の半透明背景。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1068
+msgid "Posição e tamanho"
+msgstr "位置とサイズ"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1069
+msgid "Posição na tela"
+msgstr "画面上の位置"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1070
+msgid "Altura"
+msgstr "高さ"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1071
+msgid "Na ilha, 8 px são o espaço transparente até a borda da tela."
+msgstr "アイランドでは、画面の端までの 8 px が透明な余白です。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1072
+msgid "Só do tamanho do conteúdo"
+msgstr "内容に合わせたサイズのみ"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1073
+msgid "Ligado: a barra fica centralizada, do tamanho dos ícones. Desligado: ocupa a largura toda da tela."
+msgstr "オン: バーは中央に、アイコンの幅だけ表示。オフ: 画面の幅いっぱいに表示。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1075
+msgid "Esconder sozinha"
+msgstr "自動的に隠す"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1076
+msgid "A barra some e volta quando o mouse encosta na borda."
+msgstr "マウスが端に触れるとバーが現れ、離れると隠れます。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1077
+msgid "Dock (aplicativos, embaixo)"
+msgstr "ドック（アプリ、下）"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1078
+msgid "Altura do dock"
+msgstr "ドックの高さ"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1079
+msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
+msgstr "アイコンも一緒に大きくなります。端までの余白は 8 px です。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1080
+msgid "Esconder o dock sozinho"
+msgstr "ドックを自動的に隠す"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1081
+msgid "O dock some e volta quando o mouse encosta embaixo."
+msgstr "マウスが下端に触れるとドックが現れ、離れると隠れます。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1085
+msgid "Cores e tema"
+msgstr "色とテーマ"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1087
+msgid "Paleta de cores"
+msgstr "カラーパレット"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1088
+msgid "Cores do Enlightenment, dos apps EFL (Terminology, Ephoto…) e da barra em ilha."
+msgstr "Enlightenment、EFL アプリ（Terminology、Ephoto…）、アイランドバーの色。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1091
+msgid "Ícones"
+msgstr "アイコン"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1093
+msgid "Tema GTK"
+msgstr "GTK テーマ"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1094
+msgid "Visual dos apps GTK (Firefox, Gparted, este app…), aplicado pelo E."
+msgstr "GTK アプリ（Firefox、Gparted、このアプリ…）の外観。E が適用します。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1095
+msgid "Tamanho e desempenho"
+msgstr "サイズとパフォーマンス"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1096
+msgid "Escala da interface"
+msgstr "インターフェースの倍率"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1097
+msgid "Aumenta menus, barra e janelas do E (útil em telas de alta resolução)."
+msgstr "E のメニュー・バー・ウィンドウを大きくします（高解像度画面で便利）。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1099
+msgid "Sincronizar com a tela (vsync)"
+msgstr "画面と同期 (vsync)"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1100
+msgid "Evita o efeito de 'rasgo' ao mover janelas."
+msgstr "ウィンドウを動かしたときの「ちらつき（ティアリング）」を防ぎます。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1104
+msgid "Papel de parede"
+msgstr "壁紙"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1106
+msgid "Imagem"
+msgstr "画像"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1107
+#, python-format
+msgid "Imagens de %s (voidbr-wallpapers). O E só usa .edj: a imagem escolhida é convertida em ~/.e/e/backgrounds."
+msgstr "%s の画像 (voidbr-wallpapers)。E は .edj しか使わないため、選んだ画像は ~/.e/e/backgrounds に変換されます。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1109
+msgid "📂 Escolher outra imagem…"
+msgstr "📂 ほかの画像を選ぶ…"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1113
+msgid "Vale para todas as áreas de trabalho e também para a tela de bloqueio."
+msgstr "すべてのワークスペースとロック画面に適用されます。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1117
+msgid "Módulos"
+msgstr "モジュール"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1124
+msgid "Nenhum dos módulos conhecidos foi encontrado."
+msgstr "既知のモジュールが見つかりませんでした。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1125
+msgid "Atalhos com a tecla Super"
+msgstr "Super キーのショートカット"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1144
+msgid "Para mudar atalhos: menu ☰ → Configurações do Enlightenment → Entrada → Atalhos de teclado."
+msgstr "ショートカットの変更: メニュー ☰ → Enlightenment の設定 → 入力 → キー割り当て。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1252
+#, python-format
+msgid "✔ Perfil atual: %s"
+msgstr "✔ 現在のプロファイル: %s"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1254
+#, python-format
+msgid "✔ Perfil atual: %s — o Enlightenment não está rodando: as mudanças valem no próximo login."
+msgstr "✔ 現在のプロファイル: %s — Enlightenment が起動していません。変更は次回ログイン時に反映されます。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1282
+#, python-format
+msgid "Restaurar o padrão %s?"
+msgstr "%s の標準に戻しますか?"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1283
+msgid "O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e papel de parede). O perfil atual fica guardado e pode ser escolhido de novo em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam abertas."
+msgstr "プロファイル全体を標準に戻します（バー、モジュール、ショートカット、テーマ、色、壁紙）。現在のプロファイルは保存され、設定 → プロファイルでまた選べます。Enlightenment は再起動しますが、ウィンドウは開いたままです。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1287
+msgid "Cancelar"
+msgstr "キャンセル"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1287
+msgid "Restaurar"
+msgstr "戻す"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1313
+#, python-format
+msgid "✅ Perfil \"%s\" restaurado. O Enlightenment está reiniciando."
+msgstr "✅ プロファイル「%s」を戻しました。Enlightenment を再起動しています。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1316
+#, python-format
+msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
+msgstr "✅ プロファイル「%s」を戻しました。次回ログイン時に反映されます。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1329
+msgid "ℹ️ Nada mudou."
+msgstr "ℹ️ 変更はありません。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1331
+#, python-format
+msgid "✅ Aplicado: %s. O Enlightenment reinicia para carregar (as janelas continuam abertas)."
+msgstr "✅ 適用しました: %s。読み込むために Enlightenment を再起動します（ウィンドウは開いたままです）。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1344
+msgid "Imagem do papel de parede"
+msgstr "壁紙の画像"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1346
+msgid "Imagens"
+msgstr "画像"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1367
+msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
+msgstr "ℹ️ Enlightenment の設定: デスクトップをクリック → 設定 → 設定パネル。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1404
+msgid ""
+"Ajustes do Enlightenment do VoidBR:\n"
+"barra em ilha, aparência, papel de parede,\n"
+"módulos e atalhos."
+msgstr ""
+"VoidBR の Enlightenment 調整:\n"
+"アイランドバー、外観、壁紙、\n"
+"モジュール、ショートカット。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1437
+msgid "eet não encontrado (pacote efl)."
+msgstr "eet が見つかりません（efl パッケージ）。"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1442
+#, python-format
+msgid "Perfil restaurado: %s"
+msgstr "プロファイルを戻しました: %s"
+
+#: usr/bin/voidbr-enlightenment-tweaks:1444
+#, python-format
+msgid "Perfil restaurado: %s (vale no próximo login)"
+msgstr "プロファイルを戻しました: %s（次回ログイン時に反映）"
