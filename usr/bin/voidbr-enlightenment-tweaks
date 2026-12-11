@@ -3,7 +3,7 @@
 #
 #   voidbr-enlightenment-tweaks
 #   Created: dom 08 nov 2026 15:30:00 -04
-#   Altered: qui 10 dez 2026 15:18:41 -04
+#   Altered: qui 10 dez 2026 23:59:00 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -29,6 +29,9 @@
 #     próprio da aba); antes um parâmetro novo derrubava a aba sem aviso.
 #   - v1.5 (2026-12-10): Textos traduzidos (gettext, domínio voidbr-enlightenment-tweaks):
 #     o app segue o idioma do sistema.
+#   - v1.6 (2026-12-10): Aba "🌐 Idioma e região": idioma, teclado e fuso horário, cada um
+#     com o próprio botão. Vem do voidbr-utils (/usr/lib/voidbr/voidbr_regiao_aba.py), a
+#     mesma aba dos outros voidbr-*-tweaks; sem o pacote, a aba não aparece.
 #
 #   Redistribution and use in source and binary forms, with or without
 #   modification, are permitted provided that the following conditions
@@ -95,7 +98,7 @@ _ = gettext.gettext
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk, GLib, Gio
 
-VERSAO = "1.5"
+VERSAO = "1.6"
 APP_ID = "org.voidbr.EnlightenmentTweaks"
 
 HOME = os.path.expanduser("~")
@@ -938,6 +941,20 @@ class JanelaTweaks(Gtk.ApplicationWindow):
             rolagem = Gtk.ScrolledWindow(hscrollbar_policy=Gtk.PolicyType.NEVER)
             rolagem.set_child(fabrica())
             self.indice_aba[chave] = self.abas.append_page(rolagem, Gtk.Label(label=rotulo))
+        sys.path.insert(0, "/usr/lib/voidbr")
+        # aba "Idioma e região": vem do voidbr-utils (só aparece se ele estiver instalado);
+        # cada parte tem o próprio botão, o ✅ Aplicar daqui não mexe nela
+        try:
+            import voidbr_regiao_aba
+            rolagem = Gtk.ScrolledWindow(hscrollbar_policy=Gtk.PolicyType.NEVER)
+            rolagem.set_child(voidbr_regiao_aba.criar_aba(self))
+            self.indice_aba["regiao"] = self.abas.append_page(
+                rolagem, Gtk.Label(label=_("🌐 Idioma e região")))
+            self.abas.set_scrollable(True)
+        except ImportError:
+            pass  # sem o voidbr-utils novo: o app segue sem a aba
+        except Exception as erro:  # noqa: BLE001 - erro na aba não derruba o app
+            print(_("aba Idioma e região desligada: %s") % erro, file=sys.stderr)
         # aba "Tela de login": vem do voidbr-sddm-themes (só aparece se ele estiver instalado)
         self.aba_login = None
         try:
@@ -1430,7 +1447,7 @@ def main():
         print(f"voidbr-enlightenment-tweaks {VERSAO}")
         return 0
     if "--help" in args or "-h" in args:
-        print("Uso: voidbr-enlightenment-tweaks [--aba barra|aparencia|papel|modulos|login]\n"
+        print("Uso: voidbr-enlightenment-tweaks [--aba barra|aparencia|papel|modulos|regiao|login]\n"
               "                                   [--padrao-voidbr | --padrao-enlightenment]")
         return 0
     if not shutil.which("eet"):
