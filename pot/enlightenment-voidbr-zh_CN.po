@@ -1,0 +1,136 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the enlightenment-voidbr package.
+msgid ""
+msgstr ""
+"Project-Id-Version: enlightenment-voidbr\n"
+"POT-Creation-Date: 2026-12-10 23:04-0400\n"
+"PO-Revision-Date: 2026-12-10 23:04-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: enlightenment-voidbr.c:711
+#, c-format
+msgid "ligado há %li d %li h"
+msgstr "已开机 %li 天 %li 小时"
+
+#: enlightenment-voidbr.c:713
+#, c-format
+msgid "ligado há %li h %li min"
+msgstr "已开机 %li 小时 %li 分钟"
+
+#: enlightenment-voidbr.c:715
+#, c-format
+msgid "ligado há %li min"
+msgstr "已开机 %li 分钟"
+
+#: enlightenment-voidbr.c:800
+msgid "Desconectada"
+msgstr "未连接"
+
+#: enlightenment-voidbr.c:802
+msgid "Conectada"
+msgstr "已连接"
+
+#: enlightenment-voidbr.c:803
+msgid "Cabeada"
+msgstr "有线"
+
+#: enlightenment-voidbr.c:808
+msgid "Sem placa"
+msgstr "无网卡"
+
+#: enlightenment-voidbr.c:810 enlightenment-voidbr.c:819 enlightenment-voidbr.c:822 enlightenment-voidbr.c:824 enlightenment-voidbr.c:830 enlightenment-voidbr.c:832 enlightenment-voidbr.c:842
+msgid "Desligado"
+msgstr "关闭"
+
+#: enlightenment-voidbr.c:813
+msgid "Conectado"
+msgstr "已连接"
+
+#: enlightenment-voidbr.c:813 enlightenment-voidbr.c:819 enlightenment-voidbr.c:822 enlightenment-voidbr.c:824 enlightenment-voidbr.c:828 enlightenment-voidbr.c:832 enlightenment-voidbr.c:839
+msgid "Ligado"
+msgstr "开启"
+
+#: enlightenment-voidbr.c:817
+msgid "Sem adaptador"
+msgstr "无适配器"
+
+#: enlightenment-voidbr.c:821
+msgid "Mosaico"
+msgstr "平铺"
+
+#: enlightenment-voidbr.c:823
+msgid "Não perturbe"
+msgstr "免打扰"
+
+#: enlightenment-voidbr.c:826 enlightenment-voidbr.c:828
+msgid "Microfone"
+msgstr "麦克风"
+
+#: enlightenment-voidbr.c:826
+msgid "Sem microfone"
+msgstr "无麦克风"
+
+#: enlightenment-voidbr.c:828
+msgid "Mudo"
+msgstr "已静音"
+
+#: enlightenment-voidbr.c:829
+msgid "Cafeína"
+msgstr "咖啡因"
+
+#: enlightenment-voidbr.c:830
+msgid "Tela sempre ligada"
+msgstr "屏幕常亮"
+
+#: enlightenment-voidbr.c:831
+msgid "Luz noturna"
+msgstr "夜间模式"
+
+#: enlightenment-voidbr.c:836 enlightenment-voidbr.c:839 enlightenment-voidbr.c:842
+msgid "Modo avião"
+msgstr "飞行模式"
+
+#: enlightenment-voidbr.c:836
+msgid "Sem rádios"
+msgstr "无无线设备"
+
+#: enlightenment-voidbr.c:845
+msgid "Captura"
+msgstr "截图"
+
+#: enlightenment-voidbr.c:845
+msgid "Tela ou área"
+msgstr "屏幕或区域"
+
+#: enlightenment-voidbr.c:846
+msgid "Ajustes"
+msgstr "调整"
+
+#: enlightenment-voidbr.c:854
+msgid "mudo"
+msgstr "静音"
+
+#: enlightenment-voidbr.c:873
+#, c-format
+msgid "Bateria %i%% · carregando"
+msgstr "电池 %i%% · 正在充电"
+
+#: enlightenment-voidbr.c:873
+#, c-format
+msgid "Bateria %i%%"
+msgstr "电池 %i%%"
+
+#: enlightenment-voidbr.c:1347
+msgid "VoidBR: status e central de controle"
+msgstr "VoidBR：状态和控制中心"
+
+#: enlightenment-voidbr.c:1443
+msgid "VoidBR: título da janela"
+msgstr "VoidBR：窗口标题"

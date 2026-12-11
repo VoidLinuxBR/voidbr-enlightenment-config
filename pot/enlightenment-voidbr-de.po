@@ -1,0 +1,136 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the enlightenment-voidbr package.
+msgid ""
+msgstr ""
+"Project-Id-Version: enlightenment-voidbr\n"
+"POT-Creation-Date: 2026-12-10 23:04-0400\n"
+"PO-Revision-Date: 2026-12-10 23:04-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: enlightenment-voidbr.c:711
+#, c-format
+msgid "ligado há %li d %li h"
+msgstr "seit %li T. %li Std. an"
+
+#: enlightenment-voidbr.c:713
+#, c-format
+msgid "ligado há %li h %li min"
+msgstr "seit %li Std. %li Min. an"
+
+#: enlightenment-voidbr.c:715
+#, c-format
+msgid "ligado há %li min"
+msgstr "seit %li Min. an"
+
+#: enlightenment-voidbr.c:800
+msgid "Desconectada"
+msgstr "Getrennt"
+
+#: enlightenment-voidbr.c:802
+msgid "Conectada"
+msgstr "Verbunden"
+
+#: enlightenment-voidbr.c:803
+msgid "Cabeada"
+msgstr "Kabelgebunden"
+
+#: enlightenment-voidbr.c:808
+msgid "Sem placa"
+msgstr "Kein Adapter"
+
+#: enlightenment-voidbr.c:810 enlightenment-voidbr.c:819 enlightenment-voidbr.c:822 enlightenment-voidbr.c:824 enlightenment-voidbr.c:830 enlightenment-voidbr.c:832 enlightenment-voidbr.c:842
+msgid "Desligado"
+msgstr "Aus"
+
+#: enlightenment-voidbr.c:813
+msgid "Conectado"
+msgstr "Verbunden"
+
+#: enlightenment-voidbr.c:813 enlightenment-voidbr.c:819 enlightenment-voidbr.c:822 enlightenment-voidbr.c:824 enlightenment-voidbr.c:828 enlightenment-voidbr.c:832 enlightenment-voidbr.c:839
+msgid "Ligado"
+msgstr "An"
+
+#: enlightenment-voidbr.c:817
+msgid "Sem adaptador"
+msgstr "Kein Adapter"
+
+#: enlightenment-voidbr.c:821
+msgid "Mosaico"
+msgstr "Kacheln"
+
+#: enlightenment-voidbr.c:823
+msgid "Não perturbe"
+msgstr "Nicht stören"
+
+#: enlightenment-voidbr.c:826 enlightenment-voidbr.c:828
+msgid "Microfone"
+msgstr "Mikrofon"
+
+#: enlightenment-voidbr.c:826
+msgid "Sem microfone"
+msgstr "Kein Mikrofon"
+
+#: enlightenment-voidbr.c:828
+msgid "Mudo"
+msgstr "Stumm"
+
+#: enlightenment-voidbr.c:829
+msgid "Cafeína"
+msgstr "Koffein"
+
+#: enlightenment-voidbr.c:830
+msgid "Tela sempre ligada"
+msgstr "Bildschirm immer an"
+
+#: enlightenment-voidbr.c:831
+msgid "Luz noturna"
+msgstr "Nachtlicht"
+
+#: enlightenment-voidbr.c:836 enlightenment-voidbr.c:839 enlightenment-voidbr.c:842
+msgid "Modo avião"
+msgstr "Flugmodus"
+
+#: enlightenment-voidbr.c:836
+msgid "Sem rádios"
+msgstr "Keine Funkgeräte"
+
+#: enlightenment-voidbr.c:845
+msgid "Captura"
+msgstr "Bildschirmfoto"
+
+#: enlightenment-voidbr.c:845
+msgid "Tela ou área"
+msgstr "Bildschirm oder Bereich"
+
+#: enlightenment-voidbr.c:846
+msgid "Ajustes"
+msgstr "Anpassungen"
+
+#: enlightenment-voidbr.c:854
+msgid "mudo"
+msgstr "stumm"
+
+#: enlightenment-voidbr.c:873
+#, c-format
+msgid "Bateria %i%% · carregando"
+msgstr "Akku %i%% · wird geladen"
+
+#: enlightenment-voidbr.c:873
+#, c-format
+msgid "Bateria %i%%"
+msgstr "Akku %i%%"
+
+#: enlightenment-voidbr.c:1347
+msgid "VoidBR: status e central de controle"
+msgstr "VoidBR: Status und Kontrollzentrum"
+
+#: enlightenment-voidbr.c:1443
+msgid "VoidBR: título da janela"
+msgstr "VoidBR: Fenstertitel"
