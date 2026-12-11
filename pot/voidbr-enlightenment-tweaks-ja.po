@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-enlightenment-tweaks\n"
-"POT-Creation-Date: 2026-12-10 23:39-0400\n"
-"PO-Revision-Date: 2026-12-10 23:39-0400\n"
+"POT-Creation-Date: 2026-12-11 04:41-0400\n"
+"PO-Revision-Date: 2026-12-11 04:41-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: ja\n"
@@ -20,7 +20,7 @@ msgstr "VoidBR アイランド（フローティング、角丸）"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:126
 msgid "Padrão do Enlightenment"
-msgstr "Enlightenment の標準"
+msgstr "Enlightenment の既定"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:127
 msgid "Translúcida"
@@ -225,11 +225,11 @@ msgstr "右半分"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:561
 msgid "Padrão do EFL (cinza)"
-msgstr "EFL の標準（グレー）"
+msgstr "EFL の既定（グレー）"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:586
 msgid "VoidBR (padrão)"
-msgstr "VoidBR（標準）"
+msgstr "VoidBR（既定）"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:608
 msgid "enlightenment_wallpaper_gen ou edje_cc não encontrado"
@@ -251,7 +251,7 @@ msgstr "Enlightenment の「msgbus」モジュールがオフです。設定 →
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:726
 msgid "📋 Copiando o perfil padrão…"
-msgstr "📋 標準プロファイルをコピーしています…"
+msgstr "📋 既定のプロファイルをコピーしています…"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:746 /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:845
 msgid "🔄 Reiniciando o Enlightenment…"
@@ -386,7 +386,7 @@ msgstr "ログイン画面タブを無効化: %s"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:986
 msgid "🔵 Padrão Enlightenment"
-msgstr "🔵 Enlightenment の標準"
+msgstr "🔵 Enlightenment の既定"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:987
 msgid "Volta ao Enlightenment original: barra, tema e cores do próprio E, sem nada do VoidBR."
@@ -394,7 +394,7 @@ msgstr "元の Enlightenment に戻します。E 本来のバー・テーマ・�
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:991
 msgid "↩️ Padrão VoidBR"
-msgstr "↩️ VoidBR の標準"
+msgstr "↩️ VoidBR の既定"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:992
 msgid "Volta ao visual VoidBR completo: barra e dock em ilha, central de controle, cores Tokyo Night."
@@ -562,11 +562,11 @@ msgstr "✔ 現在のプロファイル: %s — Enlightenment が起動してい
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1299
 #, python-format
 msgid "Restaurar o padrão %s?"
-msgstr "%s の標準に戻しますか?"
+msgstr "%s の既定に戻しますか?"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1300
 msgid "O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e papel de parede). O perfil atual fica guardado e pode ser escolhido de novo em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam abertas."
-msgstr "プロファイル全体を標準に戻します（バー、モジュール、ショートカット、テーマ、色、壁紙）。現在のプロファイルは保存され、設定 → プロファイルでまた選べます。Enlightenment は再起動しますが、ウィンドウは開いたままです。"
+msgstr "プロファイル全体を既定に戻します（バー、モジュール、ショートカット、テーマ、色、壁紙）。現在のプロファイルは保存され、設定 → プロファイルでまた選べます。Enlightenment は再起動しますが、ウィンドウは開いたままです。"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1304
 msgid "Cancelar"

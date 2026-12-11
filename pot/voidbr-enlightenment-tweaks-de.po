@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-enlightenment-tweaks\n"
-"POT-Creation-Date: 2026-12-10 23:39-0400\n"
-"PO-Revision-Date: 2026-12-10 23:39-0400\n"
+"POT-Creation-Date: 2026-12-11 04:41-0400\n"
+"PO-Revision-Date: 2026-12-11 04:41-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: de\n"
@@ -348,7 +348,7 @@ msgstr "ℹ️ Über / Mitwirkende"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:929
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
-msgstr "Insel-Leiste, Aussehen, Hintergrundbild, Module und Tastenkürzel"
+msgstr "Insel-Leiste, Erscheinungsbild, Hintergrundbild, Module und Tastenkürzel"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:937
 msgid "🧱 Barra"
@@ -356,7 +356,7 @@ msgstr "🧱 Leiste"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:938
 msgid "🎨 Aparência"
-msgstr "🎨 Aussehen"
+msgstr "🎨 Erscheinungsbild"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:939
 msgid "🖼️ Papel de parede"
@@ -398,7 +398,7 @@ msgstr "↩️ VoidBR-Standard"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:992
 msgid "Volta ao visual VoidBR completo: barra e dock em ilha, central de controle, cores Tokyo Night."
-msgstr "Zurück zum vollständigen VoidBR-Aussehen: Insel-Leiste und -Dock, Kontrollzentrum, Tokyo-Night-Farben."
+msgstr "Zurück zum vollständigen VoidBR-Erscheinungsbild: Insel-Leiste und -Dock, Kontrollzentrum, Tokyo-Night-Farben."
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:997
 msgid "✅ Aplicar"
@@ -490,7 +490,7 @@ msgstr "GTK-Design"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1111
 msgid "Visual dos apps GTK (Firefox, Gparted, este app…), aplicado pelo E."
-msgstr "Aussehen der GTK-Anwendungen (Firefox, Gparted, diese Anwendung…), von E angewendet."
+msgstr "Erscheinungsbild der GTK-Anwendungen (Firefox, Gparted, diese Anwendung…), von E angewendet."
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1112
 msgid "Tamanho e desempenho"
@@ -614,7 +614,7 @@ msgid ""
 "módulos e atalhos."
 msgstr ""
 "VoidBR-Anpassungen für Enlightenment:\n"
-"Insel-Leiste, Aussehen, Hintergrundbild,\n"
+"Insel-Leiste, Erscheinungsbild, Hintergrundbild,\n"
 "Module und Tastenkürzel."
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1454

@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-enlightenment-tweaks\n"
-"POT-Creation-Date: 2026-12-10 23:39-0400\n"
-"PO-Revision-Date: 2026-12-10 23:39-0400\n"
+"POT-Creation-Date: 2026-12-11 04:41-0400\n"
+"PO-Revision-Date: 2026-12-11 04:41-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: zh_TW\n"
@@ -52,7 +52,7 @@ msgstr "VoidBR 中心"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:135
 msgid "pílula de Wi-Fi/volume/bateria, central de controle e título da janela na barra"
-msgstr "欄上的 Wi-Fi/音量/電池膠囊、控制中心和視窗標題"
+msgstr "列上的 Wi-Fi/音量/電池膠囊、控制中心和視窗標題"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:137
 msgid "Rede (NetworkManager)"
@@ -60,7 +60,7 @@ msgstr "網路（NetworkManager）"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:137
 msgid "Wi-Fi, cabo e VPN no gadget da barra (E 0.28)"
-msgstr "欄小工具中的 Wi-Fi、有線和 VPN（E 0.28）"
+msgstr "列小工具中的 Wi-Fi、有線和 VPN（E 0.28）"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:138
 msgid "Rede (ConnMan)"
@@ -72,7 +72,7 @@ msgstr "僅適用於使用 connman 而非 NetworkManager 的情況"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:139
 msgid "adaptadores e dispositivos no gadget da barra"
-msgstr "欄小工具中的介面卡和裝置"
+msgstr "列小工具中的介面卡和裝置"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:140
 msgid "Área de transferência"
@@ -108,7 +108,7 @@ msgstr "音樂控制"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:145
 msgid "player na barra (MPRIS)"
-msgstr "欄上的播放器（MPRIS）"
+msgstr "列上的播放器（MPRIS）"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:146
 msgid "Atualizações"
@@ -259,23 +259,23 @@ msgstr "🔄 正在重新啟動 Enlightenment…"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:757
 msgid "estilo da barra"
-msgstr "欄樣式"
+msgstr "列樣式"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:757
 msgid "posição da barra"
-msgstr "欄位置"
+msgstr "列位置"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:757
 msgid "tamanho da barra"
-msgstr "欄大小"
+msgstr "列大小"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:758
 msgid "largura da barra"
-msgstr "欄寬度"
+msgstr "列寬度"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:758
 msgid "esconder a barra"
-msgstr "隱藏欄"
+msgstr "隱藏列"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:758
 msgid "paleta"
@@ -348,11 +348,11 @@ msgstr "ℹ️ 關於 / 致謝"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:929
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
-msgstr "懸浮島欄、外觀、桌布、模組和快速鍵"
+msgstr "懸浮島列、外觀、桌布、模組和快速鍵"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:937
 msgid "🧱 Barra"
-msgstr "🧱 欄"
+msgstr "🧱 列"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:938
 msgid "🎨 Aparência"
@@ -390,7 +390,7 @@ msgstr "🔵 Enlightenment 預設"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:987
 msgid "Volta ao Enlightenment original: barra, tema e cores do próprio E, sem nada do VoidBR."
-msgstr "恢復為原始 Enlightenment：使用 E 內建的欄、主題和顏色，不含任何 VoidBR 內容。"
+msgstr "恢復為原始 Enlightenment：使用 E 內建的列、主題和顏色，不含任何 VoidBR 內容。"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:991
 msgid "↩️ Padrão VoidBR"
@@ -398,7 +398,7 @@ msgstr "↩️ VoidBR 預設"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:992
 msgid "Volta ao visual VoidBR completo: barra e dock em ilha, central de controle, cores Tokyo Night."
-msgstr "恢復完整的 VoidBR 外觀：懸浮島欄和 Dock、控制中心、Tokyo Night 配色。"
+msgstr "恢復完整的 VoidBR 外觀：懸浮島列和 Dock、控制中心、Tokyo Night 配色。"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:997
 msgid "✅ Aplicar"
@@ -410,7 +410,7 @@ msgstr "樣式"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1082
 msgid "Estilo da barra"
-msgstr "欄樣式"
+msgstr "列樣式"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1083
 msgid "Ilha VoidBR: flutua 8 px acima da borda, com cantos arredondados e fundo translúcido nas cores da paleta."
@@ -438,7 +438,7 @@ msgstr "僅與內容同寬"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1090
 msgid "Ligado: a barra fica centralizada, do tamanho dos ícones. Desligado: ocupa a largura toda da tela."
-msgstr "開啟：欄置中，寬度與圖示相同。關閉：佔滿整個螢幕寬度。"
+msgstr "開啟：列置中，寬度與圖示相同。關閉：佔滿整個螢幕寬度。"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1092
 msgid "Esconder sozinha"
@@ -446,7 +446,7 @@ msgstr "自動隱藏"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1093
 msgid "A barra some e volta quando o mouse encosta na borda."
-msgstr "滑鼠碰到邊緣時欄會出現，離開後隱藏。"
+msgstr "滑鼠碰到邊緣時列會出現，離開後隱藏。"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1094
 msgid "Dock (aplicativos, embaixo)"
@@ -478,7 +478,7 @@ msgstr "調色盤"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1105
 msgid "Cores do Enlightenment, dos apps EFL (Terminology, Ephoto…) e da barra em ilha."
-msgstr "Enlightenment、EFL 應用程式（Terminology、Ephoto…）和懸浮島欄的顏色。"
+msgstr "Enlightenment、EFL 應用程式（Terminology、Ephoto…）和懸浮島列的顏色。"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1108
 msgid "Ícones"
@@ -502,7 +502,7 @@ msgstr "介面縮放"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1114
 msgid "Aumenta menus, barra e janelas do E (útil em telas de alta resolução)."
-msgstr "放大 E 的選單、欄和視窗（適用於高解析度螢幕）。"
+msgstr "放大 E 的選單、列和視窗（適用於高解析度螢幕）。"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1116
 msgid "Sincronizar com a tela (vsync)"
@@ -566,7 +566,7 @@ msgstr "還原 %s 預設設定？"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1300
 msgid "O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e papel de parede). O perfil atual fica guardado e pode ser escolhido de novo em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam abertas."
-msgstr "整個設定檔恢復為預設（欄、模組、快速鍵、主題、顏色和桌布）。目前設定檔會被保留，可在 設定 → 設定檔 中再次選擇。Enlightenment 將重新啟動，視窗保持開啟。"
+msgstr "整個設定檔恢復為預設（列、模組、快速鍵、主題、顏色和桌布）。目前設定檔會被保留，可在 設定 → 設定檔 中再次選擇。Enlightenment 將重新啟動，視窗保持開啟。"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1304
 msgid "Cancelar"
@@ -614,7 +614,7 @@ msgid ""
 "módulos e atalhos."
 msgstr ""
 "VoidBR 的 Enlightenment 調整：\n"
-"懸浮島欄、外觀、桌布、\n"
+"懸浮島列、外觀、桌布、\n"
 "模組和快速鍵。"
 
 #: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1454
