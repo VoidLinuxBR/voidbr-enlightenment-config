@@ -14,600 +14,600 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:125
+#: usr/bin/voidbr-enlightenment-tweaks:125
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "VoidBR 懸浮島（浮動，圓角）"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:126
+#: usr/bin/voidbr-enlightenment-tweaks:126
 msgid "Padrão do Enlightenment"
 msgstr "Enlightenment 預設"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:127
+#: usr/bin/voidbr-enlightenment-tweaks:127
 msgid "Translúcida"
 msgstr "半透明"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:128
+#: usr/bin/voidbr-enlightenment-tweaks:128
 msgid "Invisível (só os ícones)"
 msgstr "隱形（僅圖示）"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:131
+#: usr/bin/voidbr-enlightenment-tweaks:131
 msgid "Embaixo"
 msgstr "底部"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:131
+#: usr/bin/voidbr-enlightenment-tweaks:131
 msgid "Em cima"
 msgstr "頂部"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:131
+#: usr/bin/voidbr-enlightenment-tweaks:131
 msgid "À esquerda"
 msgstr "左側"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:131
+#: usr/bin/voidbr-enlightenment-tweaks:131
 msgid "À direita"
 msgstr "右側"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:135
+#: usr/bin/voidbr-enlightenment-tweaks:135
 msgid "Central VoidBR"
 msgstr "VoidBR 中心"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:135
+#: usr/bin/voidbr-enlightenment-tweaks:135
 msgid "pílula de Wi-Fi/volume/bateria, central de controle e título da janela na barra"
 msgstr "列上的 Wi-Fi/音量/電池膠囊、控制中心和視窗標題"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:137
+#: usr/bin/voidbr-enlightenment-tweaks:137
 msgid "Rede (NetworkManager)"
 msgstr "網路（NetworkManager）"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:137
+#: usr/bin/voidbr-enlightenment-tweaks:137
 msgid "Wi-Fi, cabo e VPN no gadget da barra (E 0.28)"
 msgstr "列小工具中的 Wi-Fi、有線和 VPN（E 0.28）"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:138
+#: usr/bin/voidbr-enlightenment-tweaks:138
 msgid "Rede (ConnMan)"
 msgstr "網路（ConnMan）"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:138
+#: usr/bin/voidbr-enlightenment-tweaks:138
 msgid "só para quem usa o connman em vez do NetworkManager"
 msgstr "僅適用於使用 connman 而非 NetworkManager 的情況"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:139
+#: usr/bin/voidbr-enlightenment-tweaks:139
 msgid "adaptadores e dispositivos no gadget da barra"
 msgstr "列小工具中的介面卡和裝置"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:140
+#: usr/bin/voidbr-enlightenment-tweaks:140
 msgid "Área de transferência"
 msgstr "剪貼簿"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:140
+#: usr/bin/voidbr-enlightenment-tweaks:140
 msgid "histórico do que foi copiado (E 0.28)"
 msgstr "複製內容的記錄（E 0.28）"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:141
+#: usr/bin/voidbr-enlightenment-tweaks:141
 msgid "Mosaico"
 msgstr "平鋪"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:141
+#: usr/bin/voidbr-enlightenment-tweaks:141
 msgid "janelas lado a lado em todas as áreas de trabalho; Super+Shift+setas move, Super+F deixa a janela flutuando, Super+S troca a divisão"
 msgstr "在所有工作區並排顯示視窗；Super+Shift+方向鍵移動，Super+F 讓視窗浮動，Super+S 切換分割方向"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:143
+#: usr/bin/voidbr-enlightenment-tweaks:143
 msgid "busca de apps, arquivos e janelas (Super+Espaço)"
 msgstr "搜尋應用程式、檔案和視窗（Super+空白鍵）"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:144
+#: usr/bin/voidbr-enlightenment-tweaks:144
 msgid "Captura de tela"
 msgstr "螢幕擷圖"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:144
+#: usr/bin/voidbr-enlightenment-tweaks:144
 msgid "tecla Print"
 msgstr "Print 鍵"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:145
+#: usr/bin/voidbr-enlightenment-tweaks:145
 msgid "Controle de música"
 msgstr "音樂控制"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:145
+#: usr/bin/voidbr-enlightenment-tweaks:145
 msgid "player na barra (MPRIS)"
 msgstr "列上的播放器（MPRIS）"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:146
+#: usr/bin/voidbr-enlightenment-tweaks:146
 msgid "Atualizações"
 msgstr "更新"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:146
+#: usr/bin/voidbr-enlightenment-tweaks:146
 msgid "aviso de atualizações pelo PackageKit"
 msgstr "透過 PackageKit 提示更新"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:147
+#: usr/bin/voidbr-enlightenment-tweaks:147
 msgid "Localização"
 msgstr "位置"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:147
+#: usr/bin/voidbr-enlightenment-tweaks:147
 msgid "indicador de uso da localização"
 msgstr "位置使用指示器"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:152
+#: usr/bin/voidbr-enlightenment-tweaks:152
 msgid "Everything (busca)"
 msgstr "Everything（搜尋）"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:153
+#: usr/bin/voidbr-enlightenment-tweaks:153
 msgid "Menu"
 msgstr "選單"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:154
+#: usr/bin/voidbr-enlightenment-tweaks:154
 msgid "Gerenciador de arquivos"
 msgstr "檔案管理員"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:155
+#: usr/bin/voidbr-enlightenment-tweaks:155
 msgid "Executar"
 msgstr "執行"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:156
+#: usr/bin/voidbr-enlightenment-tweaks:156
 msgid "Bloquear a tela"
 msgstr "鎖定螢幕"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:157
+#: usr/bin/voidbr-enlightenment-tweaks:157
 msgid "Mostrar a área de trabalho"
 msgstr "顯示桌面"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:158
+#: usr/bin/voidbr-enlightenment-tweaks:158
 msgid "Fechar a janela"
 msgstr "關閉視窗"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:159
+#: usr/bin/voidbr-enlightenment-tweaks:159
 msgid "Maximizar / encaixar"
 msgstr "最大化 / 貼靠"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:160
+#: usr/bin/voidbr-enlightenment-tweaks:160
 msgid "Minimizar"
 msgstr "最小化"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:161
+#: usr/bin/voidbr-enlightenment-tweaks:161
 msgid "Ir para a área de trabalho"
 msgstr "前往工作區"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:162
+#: usr/bin/voidbr-enlightenment-tweaks:162
 msgid "Mandar a janela para a área de trabalho"
 msgstr "將視窗傳送到工作區"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:163
+#: usr/bin/voidbr-enlightenment-tweaks:163
 msgid "Trocar de área de trabalho"
 msgstr "切換工作區"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:164
+#: usr/bin/voidbr-enlightenment-tweaks:164
 msgid "Menu de desligar"
 msgstr "關機選單"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:165
+#: usr/bin/voidbr-enlightenment-tweaks:165
 msgid "Alternar janelas"
 msgstr "切換視窗"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:166
+#: usr/bin/voidbr-enlightenment-tweaks:166
 msgid "Mosaico: mover a janela para a esquerda"
 msgstr "平鋪：將視窗向左移動"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:167
+#: usr/bin/voidbr-enlightenment-tweaks:167
 msgid "Mosaico: mover a janela para a direita"
 msgstr "平鋪：將視窗向右移動"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:168
+#: usr/bin/voidbr-enlightenment-tweaks:168
 msgid "Mosaico: mover a janela para cima"
 msgstr "平鋪：將視窗向上移動"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:169
+#: usr/bin/voidbr-enlightenment-tweaks:169
 msgid "Mosaico: mover a janela para baixo"
 msgstr "平鋪：將視窗向下移動"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:170
+#: usr/bin/voidbr-enlightenment-tweaks:170
 msgid "Mosaico: janela flutuante / encaixada"
 msgstr "平鋪：浮動 / 平鋪視窗"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:171
+#: usr/bin/voidbr-enlightenment-tweaks:171
 msgid "Mosaico: trocar divisão (horizontal / vertical)"
 msgstr "平鋪：切換分割（水平 / 垂直）"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:272
+#: usr/bin/voidbr-enlightenment-tweaks:272
 #, python-format
 msgid "eet falhou em %s: %s"
 msgstr "eet 處理 %s 失敗：%s"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:436
+#: usr/bin/voidbr-enlightenment-tweaks:436
 msgid "Espaço"
 msgstr "空白鍵"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:443
+#: usr/bin/voidbr-enlightenment-tweaks:443
 msgid "metade esquerda"
 msgstr "左半邊"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:443
+#: usr/bin/voidbr-enlightenment-tweaks:443
 msgid "metade direita"
 msgstr "右半邊"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:561
+#: usr/bin/voidbr-enlightenment-tweaks:561
 msgid "Padrão do EFL (cinza)"
 msgstr "EFL 預設（灰色）"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:586
+#: usr/bin/voidbr-enlightenment-tweaks:586
 msgid "VoidBR (padrão)"
 msgstr "VoidBR（預設）"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:608
+#: usr/bin/voidbr-enlightenment-tweaks:608
 msgid "enlightenment_wallpaper_gen ou edje_cc não encontrado"
 msgstr "找不到 enlightenment_wallpaper_gen 或 edje_cc"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:614
+#: usr/bin/voidbr-enlightenment-tweaks:614
 #, python-format
 msgid "falha ao converter %s: %s"
 msgstr "轉換 %s 失敗：%s"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:711
+#: usr/bin/voidbr-enlightenment-tweaks:711
 #, python-format
 msgid "perfil \"%s\" não encontrado em %s"
 msgstr "在 %s 中找不到設定檔「%s」"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:720
+#: usr/bin/voidbr-enlightenment-tweaks:720
 msgid "o módulo \"msgbus\" do Enlightenment está desligado. Ligue em Configurações → Módulos → Sistema → Message Bus e tente de novo."
 msgstr "Enlightenment 的「msgbus」模組已關閉。請在 設定 → 模組 → 系統 → Message Bus 中開啟後再試一次。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:726
+#: usr/bin/voidbr-enlightenment-tweaks:726
 msgid "📋 Copiando o perfil padrão…"
 msgstr "📋 正在複製預設設定檔…"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:746 /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:845
+#: usr/bin/voidbr-enlightenment-tweaks:746 usr/bin/voidbr-enlightenment-tweaks:845
 msgid "🔄 Reiniciando o Enlightenment…"
 msgstr "🔄 正在重新啟動 Enlightenment…"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:757
+#: usr/bin/voidbr-enlightenment-tweaks:757
 msgid "estilo da barra"
 msgstr "列樣式"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:757
+#: usr/bin/voidbr-enlightenment-tweaks:757
 msgid "posição da barra"
 msgstr "列位置"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:757
+#: usr/bin/voidbr-enlightenment-tweaks:757
 msgid "tamanho da barra"
 msgstr "列大小"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:758
+#: usr/bin/voidbr-enlightenment-tweaks:758
 msgid "largura da barra"
 msgstr "列寬度"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:758
+#: usr/bin/voidbr-enlightenment-tweaks:758
 msgid "esconder a barra"
 msgstr "隱藏列"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:758
+#: usr/bin/voidbr-enlightenment-tweaks:758
 msgid "paleta"
 msgstr "調色盤"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:759
+#: usr/bin/voidbr-enlightenment-tweaks:759
 msgid "ícones"
 msgstr "圖示"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:759
+#: usr/bin/voidbr-enlightenment-tweaks:759
 msgid "tema GTK"
 msgstr "GTK 主題"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:759
+#: usr/bin/voidbr-enlightenment-tweaks:759
 msgid "escala"
 msgstr "縮放"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:759
+#: usr/bin/voidbr-enlightenment-tweaks:759
 msgid "papel de parede"
 msgstr "桌布"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:760
+#: usr/bin/voidbr-enlightenment-tweaks:760
 msgid "módulos"
 msgstr "模組"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:760
+#: usr/bin/voidbr-enlightenment-tweaks:760
 msgid "tamanho do dock"
 msgstr "Dock 大小"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:761
+#: usr/bin/voidbr-enlightenment-tweaks:761
 msgid "esconder o dock"
 msgstr "隱藏 Dock"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:772
+#: usr/bin/voidbr-enlightenment-tweaks:772
 msgid "o módulo \"msgbus\" do Enlightenment está desligado. Ligue em Configurações → Módulos → Sistema → Message Bus e aplique de novo."
 msgstr "Enlightenment 的「msgbus」模組已關閉。請在 設定 → 模組 → 系統 → Message Bus 中開啟後重新套用。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:779
+#: usr/bin/voidbr-enlightenment-tweaks:779
 msgid "🖼️ Convertendo o papel de parede…"
 msgstr "🖼️ 正在轉換桌布…"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:803
+#: usr/bin/voidbr-enlightenment-tweaks:803
 msgid "✍️ Gravando a configuração…"
 msgstr "✍️ 正在儲存設定…"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:861
+#: usr/bin/voidbr-enlightenment-tweaks:861
 #, python-format
 msgid "%s (atual)"
 msgstr "%s（目前）"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:891
+#: usr/bin/voidbr-enlightenment-tweaks:891
 msgid "Diminuir a fonte (Ctrl -)"
 msgstr "縮小字型（Ctrl -）"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:892
+#: usr/bin/voidbr-enlightenment-tweaks:892
 msgid "Tamanho normal (Ctrl 0)"
 msgstr "正常大小（Ctrl 0）"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:893
+#: usr/bin/voidbr-enlightenment-tweaks:893
 msgid "Aumentar a fonte (Ctrl +)"
 msgstr "放大字型（Ctrl +）"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:901
+#: usr/bin/voidbr-enlightenment-tweaks:901
 msgid "⚙️ Configurações do Enlightenment"
 msgstr "⚙️ Enlightenment 設定"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:902
+#: usr/bin/voidbr-enlightenment-tweaks:902
 msgid "ℹ️ Sobre / Créditos"
 msgstr "ℹ️ 關於 / 致謝"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:929
+#: usr/bin/voidbr-enlightenment-tweaks:929
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "懸浮島列、外觀、桌布、模組和快速鍵"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:937
+#: usr/bin/voidbr-enlightenment-tweaks:937
 msgid "🧱 Barra"
 msgstr "🧱 列"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:938
+#: usr/bin/voidbr-enlightenment-tweaks:938
 msgid "🎨 Aparência"
 msgstr "🎨 外觀"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:939
+#: usr/bin/voidbr-enlightenment-tweaks:939
 msgid "🖼️ Papel de parede"
 msgstr "🖼️ 桌布"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:940
+#: usr/bin/voidbr-enlightenment-tweaks:940
 msgid "🧩 Módulos e atalhos"
 msgstr "🧩 模組和快速鍵"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:952
+#: usr/bin/voidbr-enlightenment-tweaks:952
 msgid "🌐 Idioma e região"
 msgstr "🌐 語言和地區"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:957
+#: usr/bin/voidbr-enlightenment-tweaks:957
 #, python-format
 msgid "aba Idioma e região desligada: %s"
 msgstr "「語言和地區」分頁已關閉：%s"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:970
+#: usr/bin/voidbr-enlightenment-tweaks:970
 msgid "🔐 Tela de login"
 msgstr "🔐 登入畫面"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:976
+#: usr/bin/voidbr-enlightenment-tweaks:976
 #, python-format
 msgid "aba Tela de login desligada: %s"
 msgstr "登入畫面分頁已停用：%s"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:986
+#: usr/bin/voidbr-enlightenment-tweaks:986
 msgid "🔵 Padrão Enlightenment"
 msgstr "🔵 Enlightenment 預設"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:987
+#: usr/bin/voidbr-enlightenment-tweaks:987
 msgid "Volta ao Enlightenment original: barra, tema e cores do próprio E, sem nada do VoidBR."
 msgstr "恢復為原始 Enlightenment：使用 E 內建的列、主題和顏色，不含任何 VoidBR 內容。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:991
+#: usr/bin/voidbr-enlightenment-tweaks:991
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ VoidBR 預設"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:992
+#: usr/bin/voidbr-enlightenment-tweaks:992
 msgid "Volta ao visual VoidBR completo: barra e dock em ilha, central de controle, cores Tokyo Night."
 msgstr "恢復完整的 VoidBR 外觀：懸浮島列和 Dock、控制中心、Tokyo Night 配色。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:997
+#: usr/bin/voidbr-enlightenment-tweaks:997
 msgid "✅ Aplicar"
 msgstr "✅ 套用"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1081
+#: usr/bin/voidbr-enlightenment-tweaks:1081
 msgid "Estilo"
 msgstr "樣式"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1082
+#: usr/bin/voidbr-enlightenment-tweaks:1082
 msgid "Estilo da barra"
 msgstr "列樣式"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1083
+#: usr/bin/voidbr-enlightenment-tweaks:1083
 msgid "Ilha VoidBR: flutua 8 px acima da borda, com cantos arredondados e fundo translúcido nas cores da paleta."
 msgstr "VoidBR 懸浮島：距邊緣 8 px 浮動，圓角，背景為調色盤顏色的半透明效果。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1085
+#: usr/bin/voidbr-enlightenment-tweaks:1085
 msgid "Posição e tamanho"
 msgstr "位置和大小"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1086
+#: usr/bin/voidbr-enlightenment-tweaks:1086
 msgid "Posição na tela"
 msgstr "螢幕位置"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1087
+#: usr/bin/voidbr-enlightenment-tweaks:1087
 msgid "Altura"
 msgstr "高度"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1088
+#: usr/bin/voidbr-enlightenment-tweaks:1088
 msgid "Na ilha, 8 px são o espaço transparente até a borda da tela."
 msgstr "懸浮島模式下，距螢幕邊緣的 8 px 為透明間隙。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1089
+#: usr/bin/voidbr-enlightenment-tweaks:1089
 msgid "Só do tamanho do conteúdo"
 msgstr "僅與內容同寬"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1090
+#: usr/bin/voidbr-enlightenment-tweaks:1090
 msgid "Ligado: a barra fica centralizada, do tamanho dos ícones. Desligado: ocupa a largura toda da tela."
 msgstr "開啟：列置中，寬度與圖示相同。關閉：佔滿整個螢幕寬度。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1092
+#: usr/bin/voidbr-enlightenment-tweaks:1092
 msgid "Esconder sozinha"
 msgstr "自動隱藏"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1093
+#: usr/bin/voidbr-enlightenment-tweaks:1093
 msgid "A barra some e volta quando o mouse encosta na borda."
 msgstr "滑鼠碰到邊緣時列會出現，離開後隱藏。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1094
+#: usr/bin/voidbr-enlightenment-tweaks:1094
 msgid "Dock (aplicativos, embaixo)"
 msgstr "Dock（應用程式，底部）"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1095
+#: usr/bin/voidbr-enlightenment-tweaks:1095
 msgid "Altura do dock"
 msgstr "Dock 高度"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1096
+#: usr/bin/voidbr-enlightenment-tweaks:1096
 msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
 msgstr "圖示隨之放大；距邊緣的間隙為 8 px。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1097
+#: usr/bin/voidbr-enlightenment-tweaks:1097
 msgid "Esconder o dock sozinho"
 msgstr "自動隱藏 Dock"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1098
+#: usr/bin/voidbr-enlightenment-tweaks:1098
 msgid "O dock some e volta quando o mouse encosta embaixo."
 msgstr "滑鼠碰到底部時 Dock 會出現，離開後隱藏。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1102
+#: usr/bin/voidbr-enlightenment-tweaks:1102
 msgid "Cores e tema"
 msgstr "顏色和主題"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1104
+#: usr/bin/voidbr-enlightenment-tweaks:1104
 msgid "Paleta de cores"
 msgstr "調色盤"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1105
+#: usr/bin/voidbr-enlightenment-tweaks:1105
 msgid "Cores do Enlightenment, dos apps EFL (Terminology, Ephoto…) e da barra em ilha."
 msgstr "Enlightenment、EFL 應用程式（Terminology、Ephoto…）和懸浮島列的顏色。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1108
+#: usr/bin/voidbr-enlightenment-tweaks:1108
 msgid "Ícones"
 msgstr "圖示"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1110
+#: usr/bin/voidbr-enlightenment-tweaks:1110
 msgid "Tema GTK"
 msgstr "GTK 主題"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1111
+#: usr/bin/voidbr-enlightenment-tweaks:1111
 msgid "Visual dos apps GTK (Firefox, Gparted, este app…), aplicado pelo E."
 msgstr "GTK 應用程式（Firefox、Gparted、本程式…）的外觀，由 E 套用。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1112
+#: usr/bin/voidbr-enlightenment-tweaks:1112
 msgid "Tamanho e desempenho"
 msgstr "大小和效能"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1113
+#: usr/bin/voidbr-enlightenment-tweaks:1113
 msgid "Escala da interface"
 msgstr "介面縮放"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1114
+#: usr/bin/voidbr-enlightenment-tweaks:1114
 msgid "Aumenta menus, barra e janelas do E (útil em telas de alta resolução)."
 msgstr "放大 E 的選單、列和視窗（適用於高解析度螢幕）。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1116
+#: usr/bin/voidbr-enlightenment-tweaks:1116
 msgid "Sincronizar com a tela (vsync)"
 msgstr "與螢幕同步（vsync）"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1117
+#: usr/bin/voidbr-enlightenment-tweaks:1117
 msgid "Evita o efeito de 'rasgo' ao mover janelas."
 msgstr "避免移動視窗時出現「撕裂」。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1121
+#: usr/bin/voidbr-enlightenment-tweaks:1121
 msgid "Papel de parede"
 msgstr "桌布"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1123
+#: usr/bin/voidbr-enlightenment-tweaks:1123
 msgid "Imagem"
 msgstr "圖片"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1124
+#: usr/bin/voidbr-enlightenment-tweaks:1124
 #, python-format
 msgid "Imagens de %s (voidbr-wallpapers). O E só usa .edj: a imagem escolhida é convertida em ~/.e/e/backgrounds."
 msgstr "%s 中的圖片（voidbr-wallpapers）。E 只使用 .edj：選取的圖片會轉換到 ~/.e/e/backgrounds。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1126
+#: usr/bin/voidbr-enlightenment-tweaks:1126
 msgid "📂 Escolher outra imagem…"
 msgstr "📂 選擇其他圖片…"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1130
+#: usr/bin/voidbr-enlightenment-tweaks:1130
 msgid "Vale para todas as áreas de trabalho e também para a tela de bloqueio."
 msgstr "適用於所有工作區，也適用於鎖定畫面。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1134
+#: usr/bin/voidbr-enlightenment-tweaks:1134
 msgid "Módulos"
 msgstr "模組"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1141
+#: usr/bin/voidbr-enlightenment-tweaks:1141
 msgid "Nenhum dos módulos conhecidos foi encontrado."
 msgstr "找不到任何已知模組。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1142
+#: usr/bin/voidbr-enlightenment-tweaks:1142
 msgid "Atalhos com a tecla Super"
 msgstr "Super 鍵快速鍵"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1161
+#: usr/bin/voidbr-enlightenment-tweaks:1161
 msgid "Para mudar atalhos: menu ☰ → Configurações do Enlightenment → Entrada → Atalhos de teclado."
 msgstr "變更快速鍵：選單 ☰ → Enlightenment 設定 → 輸入 → 按鍵綁定。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1269
+#: usr/bin/voidbr-enlightenment-tweaks:1269
 #, python-format
 msgid "✔ Perfil atual: %s"
 msgstr "✔ 目前設定檔：%s"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1271
+#: usr/bin/voidbr-enlightenment-tweaks:1271
 #, python-format
 msgid "✔ Perfil atual: %s — o Enlightenment não está rodando: as mudanças valem no próximo login."
 msgstr "✔ 目前設定檔：%s — Enlightenment 未執行：變更將在下次登入時生效。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1299
+#: usr/bin/voidbr-enlightenment-tweaks:1299
 #, python-format
 msgid "Restaurar o padrão %s?"
 msgstr "還原 %s 預設設定？"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1300
+#: usr/bin/voidbr-enlightenment-tweaks:1300
 msgid "O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e papel de parede). O perfil atual fica guardado e pode ser escolhido de novo em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam abertas."
 msgstr "整個設定檔恢復為預設（列、模組、快速鍵、主題、顏色和桌布）。目前設定檔會被保留，可在 設定 → 設定檔 中再次選擇。Enlightenment 將重新啟動，視窗保持開啟。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1304
+#: usr/bin/voidbr-enlightenment-tweaks:1304
 msgid "Cancelar"
 msgstr "取消"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1304
+#: usr/bin/voidbr-enlightenment-tweaks:1304
 msgid "Restaurar"
 msgstr "還原"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1330
+#: usr/bin/voidbr-enlightenment-tweaks:1330
 #, python-format
 msgid "✅ Perfil \"%s\" restaurado. O Enlightenment está reiniciando."
 msgstr "✅ 已還原設定檔「%s」。Enlightenment 正在重新啟動。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1333
+#: usr/bin/voidbr-enlightenment-tweaks:1333
 #, python-format
 msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
 msgstr "✅ 已還原設定檔「%s」；將在下次登入時生效。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1346
+#: usr/bin/voidbr-enlightenment-tweaks:1346
 msgid "ℹ️ Nada mudou."
 msgstr "ℹ️ 沒有任何變更。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1348
+#: usr/bin/voidbr-enlightenment-tweaks:1348
 #, python-format
 msgid "✅ Aplicado: %s. O Enlightenment reinicia para carregar (as janelas continuam abertas)."
 msgstr "✅ 已套用：%s。Enlightenment 將重新啟動以載入（視窗保持開啟）。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1361
+#: usr/bin/voidbr-enlightenment-tweaks:1361
 msgid "Imagem do papel de parede"
 msgstr "桌布圖片"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1363
+#: usr/bin/voidbr-enlightenment-tweaks:1363
 msgid "Imagens"
 msgstr "圖片"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1384
+#: usr/bin/voidbr-enlightenment-tweaks:1384
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Enlightenment 設定：點擊桌面 → 設定 → 設定面板。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1421
+#: usr/bin/voidbr-enlightenment-tweaks:1421
 msgid ""
 "Ajustes do Enlightenment do VoidBR:\n"
 "barra em ilha, aparência, papel de parede,\n"
@@ -617,16 +617,16 @@ msgstr ""
 "懸浮島列、外觀、桌布、\n"
 "模組和快速鍵。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1454
+#: usr/bin/voidbr-enlightenment-tweaks:1454
 msgid "eet não encontrado (pacote efl)."
 msgstr "找不到 eet（efl 套件）。"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1459
+#: usr/bin/voidbr-enlightenment-tweaks:1459
 #, python-format
 msgid "Perfil restaurado: %s"
 msgstr "設定檔已還原：%s"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1461
+#: usr/bin/voidbr-enlightenment-tweaks:1461
 #, python-format
 msgid "Perfil restaurado: %s (vale no próximo login)"
 msgstr "設定檔已還原：%s（下次登入時生效）"

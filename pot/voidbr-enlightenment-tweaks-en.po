@@ -14,600 +14,600 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:125
+#: usr/bin/voidbr-enlightenment-tweaks:125
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "VoidBR island (floating, rounded corners)"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:126
+#: usr/bin/voidbr-enlightenment-tweaks:126
 msgid "Padrão do Enlightenment"
 msgstr "Enlightenment default"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:127
+#: usr/bin/voidbr-enlightenment-tweaks:127
 msgid "Translúcida"
 msgstr "Translucent"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:128
+#: usr/bin/voidbr-enlightenment-tweaks:128
 msgid "Invisível (só os ícones)"
 msgstr "Invisible (icons only)"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:131
+#: usr/bin/voidbr-enlightenment-tweaks:131
 msgid "Embaixo"
 msgstr "Bottom"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:131
+#: usr/bin/voidbr-enlightenment-tweaks:131
 msgid "Em cima"
 msgstr "Top"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:131
+#: usr/bin/voidbr-enlightenment-tweaks:131
 msgid "À esquerda"
 msgstr "Left"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:131
+#: usr/bin/voidbr-enlightenment-tweaks:131
 msgid "À direita"
 msgstr "Right"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:135
+#: usr/bin/voidbr-enlightenment-tweaks:135
 msgid "Central VoidBR"
 msgstr "VoidBR center"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:135
+#: usr/bin/voidbr-enlightenment-tweaks:135
 msgid "pílula de Wi-Fi/volume/bateria, central de controle e título da janela na barra"
 msgstr "Wi-Fi/volume/battery pill, control center and window title on the bar"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:137
+#: usr/bin/voidbr-enlightenment-tweaks:137
 msgid "Rede (NetworkManager)"
 msgstr "Network (NetworkManager)"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:137
+#: usr/bin/voidbr-enlightenment-tweaks:137
 msgid "Wi-Fi, cabo e VPN no gadget da barra (E 0.28)"
 msgstr "Wi-Fi, cable and VPN in the bar gadget (E 0.28)"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:138
+#: usr/bin/voidbr-enlightenment-tweaks:138
 msgid "Rede (ConnMan)"
 msgstr "Network (ConnMan)"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:138
+#: usr/bin/voidbr-enlightenment-tweaks:138
 msgid "só para quem usa o connman em vez do NetworkManager"
 msgstr "only if you use connman instead of NetworkManager"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:139
+#: usr/bin/voidbr-enlightenment-tweaks:139
 msgid "adaptadores e dispositivos no gadget da barra"
 msgstr "adapters and devices in the bar gadget"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:140
+#: usr/bin/voidbr-enlightenment-tweaks:140
 msgid "Área de transferência"
 msgstr "Clipboard"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:140
+#: usr/bin/voidbr-enlightenment-tweaks:140
 msgid "histórico do que foi copiado (E 0.28)"
 msgstr "history of what was copied (E 0.28)"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:141
+#: usr/bin/voidbr-enlightenment-tweaks:141
 msgid "Mosaico"
 msgstr "Tiling"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:141
+#: usr/bin/voidbr-enlightenment-tweaks:141
 msgid "janelas lado a lado em todas as áreas de trabalho; Super+Shift+setas move, Super+F deixa a janela flutuando, Super+S troca a divisão"
 msgstr "windows side by side on all workspaces; Super+Shift+arrows moves, Super+F floats the window, Super+S changes the split"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:143
+#: usr/bin/voidbr-enlightenment-tweaks:143
 msgid "busca de apps, arquivos e janelas (Super+Espaço)"
 msgstr "search for apps, files and windows (Super+Space)"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:144
+#: usr/bin/voidbr-enlightenment-tweaks:144
 msgid "Captura de tela"
 msgstr "Screenshot"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:144
+#: usr/bin/voidbr-enlightenment-tweaks:144
 msgid "tecla Print"
 msgstr "Print key"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:145
+#: usr/bin/voidbr-enlightenment-tweaks:145
 msgid "Controle de música"
 msgstr "Music control"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:145
+#: usr/bin/voidbr-enlightenment-tweaks:145
 msgid "player na barra (MPRIS)"
 msgstr "player on the bar (MPRIS)"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:146
+#: usr/bin/voidbr-enlightenment-tweaks:146
 msgid "Atualizações"
 msgstr "Updates"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:146
+#: usr/bin/voidbr-enlightenment-tweaks:146
 msgid "aviso de atualizações pelo PackageKit"
 msgstr "update notices through PackageKit"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:147
+#: usr/bin/voidbr-enlightenment-tweaks:147
 msgid "Localização"
 msgstr "Location"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:147
+#: usr/bin/voidbr-enlightenment-tweaks:147
 msgid "indicador de uso da localização"
 msgstr "location usage indicator"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:152
+#: usr/bin/voidbr-enlightenment-tweaks:152
 msgid "Everything (busca)"
 msgstr "Everything (search)"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:153
+#: usr/bin/voidbr-enlightenment-tweaks:153
 msgid "Menu"
 msgstr "Menu"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:154
+#: usr/bin/voidbr-enlightenment-tweaks:154
 msgid "Gerenciador de arquivos"
 msgstr "File manager"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:155
+#: usr/bin/voidbr-enlightenment-tweaks:155
 msgid "Executar"
 msgstr "Run"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:156
+#: usr/bin/voidbr-enlightenment-tweaks:156
 msgid "Bloquear a tela"
 msgstr "Lock screen"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:157
+#: usr/bin/voidbr-enlightenment-tweaks:157
 msgid "Mostrar a área de trabalho"
 msgstr "Show the desktop"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:158
+#: usr/bin/voidbr-enlightenment-tweaks:158
 msgid "Fechar a janela"
 msgstr "Close the window"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:159
+#: usr/bin/voidbr-enlightenment-tweaks:159
 msgid "Maximizar / encaixar"
 msgstr "Maximize / snap"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:160
+#: usr/bin/voidbr-enlightenment-tweaks:160
 msgid "Minimizar"
 msgstr "Minimize"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:161
+#: usr/bin/voidbr-enlightenment-tweaks:161
 msgid "Ir para a área de trabalho"
 msgstr "Go to workspace"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:162
+#: usr/bin/voidbr-enlightenment-tweaks:162
 msgid "Mandar a janela para a área de trabalho"
 msgstr "Send the window to workspace"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:163
+#: usr/bin/voidbr-enlightenment-tweaks:163
 msgid "Trocar de área de trabalho"
 msgstr "Switch workspace"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:164
+#: usr/bin/voidbr-enlightenment-tweaks:164
 msgid "Menu de desligar"
 msgstr "Power menu"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:165
+#: usr/bin/voidbr-enlightenment-tweaks:165
 msgid "Alternar janelas"
 msgstr "Switch windows"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:166
+#: usr/bin/voidbr-enlightenment-tweaks:166
 msgid "Mosaico: mover a janela para a esquerda"
 msgstr "Tiling: move the window left"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:167
+#: usr/bin/voidbr-enlightenment-tweaks:167
 msgid "Mosaico: mover a janela para a direita"
 msgstr "Tiling: move the window right"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:168
+#: usr/bin/voidbr-enlightenment-tweaks:168
 msgid "Mosaico: mover a janela para cima"
 msgstr "Tiling: move the window up"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:169
+#: usr/bin/voidbr-enlightenment-tweaks:169
 msgid "Mosaico: mover a janela para baixo"
 msgstr "Tiling: move the window down"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:170
+#: usr/bin/voidbr-enlightenment-tweaks:170
 msgid "Mosaico: janela flutuante / encaixada"
 msgstr "Tiling: floating / tiled window"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:171
+#: usr/bin/voidbr-enlightenment-tweaks:171
 msgid "Mosaico: trocar divisão (horizontal / vertical)"
 msgstr "Tiling: change split (horizontal / vertical)"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:272
+#: usr/bin/voidbr-enlightenment-tweaks:272
 #, python-format
 msgid "eet falhou em %s: %s"
 msgstr "eet failed on %s: %s"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:436
+#: usr/bin/voidbr-enlightenment-tweaks:436
 msgid "Espaço"
 msgstr "Space"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:443
+#: usr/bin/voidbr-enlightenment-tweaks:443
 msgid "metade esquerda"
 msgstr "left half"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:443
+#: usr/bin/voidbr-enlightenment-tweaks:443
 msgid "metade direita"
 msgstr "right half"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:561
+#: usr/bin/voidbr-enlightenment-tweaks:561
 msgid "Padrão do EFL (cinza)"
 msgstr "EFL default (gray)"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:586
+#: usr/bin/voidbr-enlightenment-tweaks:586
 msgid "VoidBR (padrão)"
 msgstr "VoidBR (default)"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:608
+#: usr/bin/voidbr-enlightenment-tweaks:608
 msgid "enlightenment_wallpaper_gen ou edje_cc não encontrado"
 msgstr "enlightenment_wallpaper_gen or edje_cc not found"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:614
+#: usr/bin/voidbr-enlightenment-tweaks:614
 #, python-format
 msgid "falha ao converter %s: %s"
 msgstr "failed to convert %s: %s"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:711
+#: usr/bin/voidbr-enlightenment-tweaks:711
 #, python-format
 msgid "perfil \"%s\" não encontrado em %s"
 msgstr "profile \"%s\" not found in %s"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:720
+#: usr/bin/voidbr-enlightenment-tweaks:720
 msgid "o módulo \"msgbus\" do Enlightenment está desligado. Ligue em Configurações → Módulos → Sistema → Message Bus e tente de novo."
 msgstr "the Enlightenment \"msgbus\" module is off. Turn it on in Settings → Modules → System → Message Bus and try again."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:726
+#: usr/bin/voidbr-enlightenment-tweaks:726
 msgid "📋 Copiando o perfil padrão…"
 msgstr "📋 Copying the default profile…"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:746 /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:845
+#: usr/bin/voidbr-enlightenment-tweaks:746 usr/bin/voidbr-enlightenment-tweaks:845
 msgid "🔄 Reiniciando o Enlightenment…"
 msgstr "🔄 Restarting Enlightenment…"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:757
+#: usr/bin/voidbr-enlightenment-tweaks:757
 msgid "estilo da barra"
 msgstr "bar style"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:757
+#: usr/bin/voidbr-enlightenment-tweaks:757
 msgid "posição da barra"
 msgstr "bar position"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:757
+#: usr/bin/voidbr-enlightenment-tweaks:757
 msgid "tamanho da barra"
 msgstr "bar size"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:758
+#: usr/bin/voidbr-enlightenment-tweaks:758
 msgid "largura da barra"
 msgstr "bar width"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:758
+#: usr/bin/voidbr-enlightenment-tweaks:758
 msgid "esconder a barra"
 msgstr "hide the bar"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:758
+#: usr/bin/voidbr-enlightenment-tweaks:758
 msgid "paleta"
 msgstr "palette"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:759
+#: usr/bin/voidbr-enlightenment-tweaks:759
 msgid "ícones"
 msgstr "icons"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:759
+#: usr/bin/voidbr-enlightenment-tweaks:759
 msgid "tema GTK"
 msgstr "GTK theme"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:759
+#: usr/bin/voidbr-enlightenment-tweaks:759
 msgid "escala"
 msgstr "scale"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:759
+#: usr/bin/voidbr-enlightenment-tweaks:759
 msgid "papel de parede"
 msgstr "wallpaper"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:760
+#: usr/bin/voidbr-enlightenment-tweaks:760
 msgid "módulos"
 msgstr "modules"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:760
+#: usr/bin/voidbr-enlightenment-tweaks:760
 msgid "tamanho do dock"
 msgstr "dock size"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:761
+#: usr/bin/voidbr-enlightenment-tweaks:761
 msgid "esconder o dock"
 msgstr "hide the dock"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:772
+#: usr/bin/voidbr-enlightenment-tweaks:772
 msgid "o módulo \"msgbus\" do Enlightenment está desligado. Ligue em Configurações → Módulos → Sistema → Message Bus e aplique de novo."
 msgstr "the Enlightenment \"msgbus\" module is off. Turn it on in Settings → Modules → System → Message Bus and apply again."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:779
+#: usr/bin/voidbr-enlightenment-tweaks:779
 msgid "🖼️ Convertendo o papel de parede…"
 msgstr "🖼️ Converting the wallpaper…"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:803
+#: usr/bin/voidbr-enlightenment-tweaks:803
 msgid "✍️ Gravando a configuração…"
 msgstr "✍️ Saving the configuration…"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:861
+#: usr/bin/voidbr-enlightenment-tweaks:861
 #, python-format
 msgid "%s (atual)"
 msgstr "%s (current)"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:891
+#: usr/bin/voidbr-enlightenment-tweaks:891
 msgid "Diminuir a fonte (Ctrl -)"
 msgstr "Smaller font (Ctrl -)"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:892
+#: usr/bin/voidbr-enlightenment-tweaks:892
 msgid "Tamanho normal (Ctrl 0)"
 msgstr "Normal size (Ctrl 0)"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:893
+#: usr/bin/voidbr-enlightenment-tweaks:893
 msgid "Aumentar a fonte (Ctrl +)"
 msgstr "Larger font (Ctrl +)"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:901
+#: usr/bin/voidbr-enlightenment-tweaks:901
 msgid "⚙️ Configurações do Enlightenment"
 msgstr "⚙️ Enlightenment settings"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:902
+#: usr/bin/voidbr-enlightenment-tweaks:902
 msgid "ℹ️ Sobre / Créditos"
 msgstr "ℹ️ About / Credits"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:929
+#: usr/bin/voidbr-enlightenment-tweaks:929
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "Island bar, appearance, wallpaper, modules and shortcuts"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:937
+#: usr/bin/voidbr-enlightenment-tweaks:937
 msgid "🧱 Barra"
 msgstr "🧱 Bar"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:938
+#: usr/bin/voidbr-enlightenment-tweaks:938
 msgid "🎨 Aparência"
 msgstr "🎨 Appearance"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:939
+#: usr/bin/voidbr-enlightenment-tweaks:939
 msgid "🖼️ Papel de parede"
 msgstr "🖼️ Wallpaper"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:940
+#: usr/bin/voidbr-enlightenment-tweaks:940
 msgid "🧩 Módulos e atalhos"
 msgstr "🧩 Modules and shortcuts"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:952
+#: usr/bin/voidbr-enlightenment-tweaks:952
 msgid "🌐 Idioma e região"
 msgstr "🌐 Language and region"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:957
+#: usr/bin/voidbr-enlightenment-tweaks:957
 #, python-format
 msgid "aba Idioma e região desligada: %s"
 msgstr "Language and region tab turned off: %s"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:970
+#: usr/bin/voidbr-enlightenment-tweaks:970
 msgid "🔐 Tela de login"
 msgstr "🔐 Login screen"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:976
+#: usr/bin/voidbr-enlightenment-tweaks:976
 #, python-format
 msgid "aba Tela de login desligada: %s"
 msgstr "Login screen tab disabled: %s"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:986
+#: usr/bin/voidbr-enlightenment-tweaks:986
 msgid "🔵 Padrão Enlightenment"
 msgstr "🔵 Enlightenment default"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:987
+#: usr/bin/voidbr-enlightenment-tweaks:987
 msgid "Volta ao Enlightenment original: barra, tema e cores do próprio E, sem nada do VoidBR."
 msgstr "Back to the original Enlightenment: E's own bar, theme and colors, with nothing from VoidBR."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:991
+#: usr/bin/voidbr-enlightenment-tweaks:991
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ VoidBR default"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:992
+#: usr/bin/voidbr-enlightenment-tweaks:992
 msgid "Volta ao visual VoidBR completo: barra e dock em ilha, central de controle, cores Tokyo Night."
 msgstr "Back to the full VoidBR look: island bar and dock, control center, Tokyo Night colors."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:997
+#: usr/bin/voidbr-enlightenment-tweaks:997
 msgid "✅ Aplicar"
 msgstr "✅ Apply"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1081
+#: usr/bin/voidbr-enlightenment-tweaks:1081
 msgid "Estilo"
 msgstr "Style"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1082
+#: usr/bin/voidbr-enlightenment-tweaks:1082
 msgid "Estilo da barra"
 msgstr "Bar style"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1083
+#: usr/bin/voidbr-enlightenment-tweaks:1083
 msgid "Ilha VoidBR: flutua 8 px acima da borda, com cantos arredondados e fundo translúcido nas cores da paleta."
 msgstr "VoidBR island: floats 8 px above the edge, with rounded corners and a translucent background in the palette colors."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1085
+#: usr/bin/voidbr-enlightenment-tweaks:1085
 msgid "Posição e tamanho"
 msgstr "Position and size"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1086
+#: usr/bin/voidbr-enlightenment-tweaks:1086
 msgid "Posição na tela"
 msgstr "Position on screen"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1087
+#: usr/bin/voidbr-enlightenment-tweaks:1087
 msgid "Altura"
 msgstr "Height"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1088
+#: usr/bin/voidbr-enlightenment-tweaks:1088
 msgid "Na ilha, 8 px são o espaço transparente até a borda da tela."
 msgstr "In the island, 8 px are the transparent gap to the screen edge."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1089
+#: usr/bin/voidbr-enlightenment-tweaks:1089
 msgid "Só do tamanho do conteúdo"
 msgstr "Only as wide as its content"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1090
+#: usr/bin/voidbr-enlightenment-tweaks:1090
 msgid "Ligado: a barra fica centralizada, do tamanho dos ícones. Desligado: ocupa a largura toda da tela."
 msgstr "On: the bar is centered and as wide as its icons. Off: it takes the full screen width."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1092
+#: usr/bin/voidbr-enlightenment-tweaks:1092
 msgid "Esconder sozinha"
 msgstr "Auto-hide"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1093
+#: usr/bin/voidbr-enlightenment-tweaks:1093
 msgid "A barra some e volta quando o mouse encosta na borda."
 msgstr "The bar hides and comes back when the mouse touches the edge."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1094
+#: usr/bin/voidbr-enlightenment-tweaks:1094
 msgid "Dock (aplicativos, embaixo)"
 msgstr "Dock (applications, bottom)"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1095
+#: usr/bin/voidbr-enlightenment-tweaks:1095
 msgid "Altura do dock"
 msgstr "Dock height"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1096
+#: usr/bin/voidbr-enlightenment-tweaks:1096
 msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
 msgstr "The icons grow with it; 8 px are the gap to the edge."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1097
+#: usr/bin/voidbr-enlightenment-tweaks:1097
 msgid "Esconder o dock sozinho"
 msgstr "Auto-hide the dock"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1098
+#: usr/bin/voidbr-enlightenment-tweaks:1098
 msgid "O dock some e volta quando o mouse encosta embaixo."
 msgstr "The dock hides and comes back when the mouse touches the bottom."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1102
+#: usr/bin/voidbr-enlightenment-tweaks:1102
 msgid "Cores e tema"
 msgstr "Colors and theme"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1104
+#: usr/bin/voidbr-enlightenment-tweaks:1104
 msgid "Paleta de cores"
 msgstr "Color palette"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1105
+#: usr/bin/voidbr-enlightenment-tweaks:1105
 msgid "Cores do Enlightenment, dos apps EFL (Terminology, Ephoto…) e da barra em ilha."
 msgstr "Colors of Enlightenment, EFL apps (Terminology, Ephoto…) and the island bar."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1108
+#: usr/bin/voidbr-enlightenment-tweaks:1108
 msgid "Ícones"
 msgstr "Icons"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1110
+#: usr/bin/voidbr-enlightenment-tweaks:1110
 msgid "Tema GTK"
 msgstr "GTK theme"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1111
+#: usr/bin/voidbr-enlightenment-tweaks:1111
 msgid "Visual dos apps GTK (Firefox, Gparted, este app…), aplicado pelo E."
 msgstr "Look of GTK apps (Firefox, Gparted, this app…), applied by E."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1112
+#: usr/bin/voidbr-enlightenment-tweaks:1112
 msgid "Tamanho e desempenho"
 msgstr "Size and performance"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1113
+#: usr/bin/voidbr-enlightenment-tweaks:1113
 msgid "Escala da interface"
 msgstr "Interface scale"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1114
+#: usr/bin/voidbr-enlightenment-tweaks:1114
 msgid "Aumenta menus, barra e janelas do E (útil em telas de alta resolução)."
 msgstr "Enlarges E's menus, bar and windows (useful on high-resolution screens)."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1116
+#: usr/bin/voidbr-enlightenment-tweaks:1116
 msgid "Sincronizar com a tela (vsync)"
 msgstr "Sync with the screen (vsync)"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1117
+#: usr/bin/voidbr-enlightenment-tweaks:1117
 msgid "Evita o efeito de 'rasgo' ao mover janelas."
 msgstr "Avoids 'tearing' when moving windows."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1121
+#: usr/bin/voidbr-enlightenment-tweaks:1121
 msgid "Papel de parede"
 msgstr "Wallpaper"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1123
+#: usr/bin/voidbr-enlightenment-tweaks:1123
 msgid "Imagem"
 msgstr "Image"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1124
+#: usr/bin/voidbr-enlightenment-tweaks:1124
 #, python-format
 msgid "Imagens de %s (voidbr-wallpapers). O E só usa .edj: a imagem escolhida é convertida em ~/.e/e/backgrounds."
 msgstr "Images from %s (voidbr-wallpapers). E only uses .edj: the chosen image is converted into ~/.e/e/backgrounds."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1126
+#: usr/bin/voidbr-enlightenment-tweaks:1126
 msgid "📂 Escolher outra imagem…"
 msgstr "📂 Choose another image…"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1130
+#: usr/bin/voidbr-enlightenment-tweaks:1130
 msgid "Vale para todas as áreas de trabalho e também para a tela de bloqueio."
 msgstr "Applies to all workspaces and also to the lock screen."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1134
+#: usr/bin/voidbr-enlightenment-tweaks:1134
 msgid "Módulos"
 msgstr "Modules"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1141
+#: usr/bin/voidbr-enlightenment-tweaks:1141
 msgid "Nenhum dos módulos conhecidos foi encontrado."
 msgstr "None of the known modules was found."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1142
+#: usr/bin/voidbr-enlightenment-tweaks:1142
 msgid "Atalhos com a tecla Super"
 msgstr "Shortcuts with the Super key"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1161
+#: usr/bin/voidbr-enlightenment-tweaks:1161
 msgid "Para mudar atalhos: menu ☰ → Configurações do Enlightenment → Entrada → Atalhos de teclado."
 msgstr "To change shortcuts: menu ☰ → Enlightenment settings → Input → Key Bindings."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1269
+#: usr/bin/voidbr-enlightenment-tweaks:1269
 #, python-format
 msgid "✔ Perfil atual: %s"
 msgstr "✔ Current profile: %s"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1271
+#: usr/bin/voidbr-enlightenment-tweaks:1271
 #, python-format
 msgid "✔ Perfil atual: %s — o Enlightenment não está rodando: as mudanças valem no próximo login."
 msgstr "✔ Current profile: %s — Enlightenment is not running: changes take effect at the next login."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1299
+#: usr/bin/voidbr-enlightenment-tweaks:1299
 #, python-format
 msgid "Restaurar o padrão %s?"
 msgstr "Restore the %s default?"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1300
+#: usr/bin/voidbr-enlightenment-tweaks:1300
 msgid "O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e papel de parede). O perfil atual fica guardado e pode ser escolhido de novo em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam abertas."
 msgstr "The whole profile goes back to the default (bar, modules, shortcuts, theme, colors and wallpaper). The current profile is kept and can be chosen again in Settings → Profiles. Enlightenment restarts; windows stay open."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1304
+#: usr/bin/voidbr-enlightenment-tweaks:1304
 msgid "Cancelar"
 msgstr "Cancel"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1304
+#: usr/bin/voidbr-enlightenment-tweaks:1304
 msgid "Restaurar"
 msgstr "Restore"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1330
+#: usr/bin/voidbr-enlightenment-tweaks:1330
 #, python-format
 msgid "✅ Perfil \"%s\" restaurado. O Enlightenment está reiniciando."
 msgstr "✅ Profile \"%s\" restored. Enlightenment is restarting."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1333
+#: usr/bin/voidbr-enlightenment-tweaks:1333
 #, python-format
 msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
 msgstr "✅ Profile \"%s\" restored; it takes effect at the next login."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1346
+#: usr/bin/voidbr-enlightenment-tweaks:1346
 msgid "ℹ️ Nada mudou."
 msgstr "ℹ️ Nothing changed."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1348
+#: usr/bin/voidbr-enlightenment-tweaks:1348
 #, python-format
 msgid "✅ Aplicado: %s. O Enlightenment reinicia para carregar (as janelas continuam abertas)."
 msgstr "✅ Applied: %s. Enlightenment restarts to load it (windows stay open)."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1361
+#: usr/bin/voidbr-enlightenment-tweaks:1361
 msgid "Imagem do papel de parede"
 msgstr "Wallpaper image"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1363
+#: usr/bin/voidbr-enlightenment-tweaks:1363
 msgid "Imagens"
 msgstr "Images"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1384
+#: usr/bin/voidbr-enlightenment-tweaks:1384
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Enlightenment settings: click the desktop → Settings → Settings Panel."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1421
+#: usr/bin/voidbr-enlightenment-tweaks:1421
 msgid ""
 "Ajustes do Enlightenment do VoidBR:\n"
 "barra em ilha, aparência, papel de parede,\n"
@@ -617,16 +617,16 @@ msgstr ""
 "island bar, appearance, wallpaper,\n"
 "modules and shortcuts."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1454
+#: usr/bin/voidbr-enlightenment-tweaks:1454
 msgid "eet não encontrado (pacote efl)."
 msgstr "eet not found (efl package)."
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1459
+#: usr/bin/voidbr-enlightenment-tweaks:1459
 #, python-format
 msgid "Perfil restaurado: %s"
 msgstr "Profile restored: %s"
 
-#: /home/claude/voidbr-enlightenment-config/usr/bin/voidbr-enlightenment-tweaks:1461
+#: usr/bin/voidbr-enlightenment-tweaks:1461
 #, python-format
 msgid "Perfil restaurado: %s (vale no próximo login)"
 msgstr "Profile restored: %s (takes effect at the next login)"
