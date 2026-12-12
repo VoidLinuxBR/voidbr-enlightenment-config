@@ -3,7 +3,7 @@
 #
 #   voidbr-enlightenment-tweaks
 #   Created: dom 08 nov 2026 15:30:00 -04
-#   Altered: qui 10 dez 2026 23:59:00 -04
+#   Altered: sáb 12 dez 2026 08:50:00 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -32,6 +32,8 @@
 #   - v1.6 (2026-12-10): Aba "🌐 Idioma e região": idioma, teclado e fuso horário, cada um
 #     com o próprio botão. Vem do voidbr-utils (/usr/lib/voidbr/voidbr_regiao_aba.py), a
 #     mesma aba dos outros voidbr-*-tweaks; sem o pacote, a aba não aparece.
+#   - v1.7 (2026-12-12): Na aba "🌐 Idioma e região" a barra de botões de baixo
+#     some (cada parte da aba tem o próprio botão; eram dois "Aplicar").
 #
 #   Redistribution and use in source and binary forms, with or without
 #   modification, are permitted provided that the following conditions
@@ -98,7 +100,7 @@ _ = gettext.gettext
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk, GLib, Gio
 
-VERSAO = "1.6"
+VERSAO = "1.7"
 APP_ID = "org.voidbr.EnlightenmentTweaks"
 
 HOME = os.path.expanduser("~")
@@ -1000,6 +1002,11 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         for b in (b_e, b_voidbr, self.b_aplicar):
             linha.append(b)
         caixa.append(linha)
+        # na aba "Idioma e região" cada parte tem o próprio botão: a barra daqui some lá
+        try:
+            voidbr_regiao_aba.esconder_na_aba(self.abas, self.indice_aba.get("regiao"), linha)
+        except (NameError, AttributeError):
+            pass  # sem a aba, ou voidbr-utils antigo
 
         self._vigia = None
         self._vigia_perfil = None
