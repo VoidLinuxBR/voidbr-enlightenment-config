@@ -3,7 +3,7 @@
 #
 #   voidbr-enlightenment-tweaks
 #   Created: dom 08 nov 2026 15:30:00 -04
-#   Altered: sáb 12 dez 2026 08:50:00 -04
+#   Altered: ter 15 dez 2026 12:54:18 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -34,6 +34,13 @@
 #     mesma aba dos outros voidbr-*-tweaks; sem o pacote, a aba não aparece.
 #   - v1.7 (2026-12-12): Na aba "🌐 Idioma e região" a barra de botões de baixo
 #     some (cada parte da aba tem o próprio botão; eram dois "Aplicar").
+#   - v1.8 (2026-12-15): Modo de configuração e perfis (voidbr_modo_ui, do
+#     voidbr-utils): botão "👤 Usuário" (configuração própria: as atualizações
+#     dos pacotes não mexem na pasta; pode restaurar a guardada), botão
+#     "🗂️ Perfis" (salvar/carregar perfis e restaurar backups) e o modo na
+#     barra de status.
+#     Os botões de padrão marcam o modo antes de restaurar (ao sair do modo
+#     Usuário, a configuração dele é guardada).
 #
 #   Redistribution and use in source and binary forms, with or without
 #   modification, are permitted provided that the following conditions
@@ -100,7 +107,7 @@ _ = gettext.gettext
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk, GLib, Gio
 
-VERSAO = "1.7"
+VERSAO = "1.8"
 APP_ID = "org.voidbr.EnlightenmentTweaks"
 
 HOME = os.path.expanduser("~")
@@ -944,6 +951,13 @@ class JanelaTweaks(Gtk.ApplicationWindow):
             rolagem.set_child(fabrica())
             self.indice_aba[chave] = self.abas.append_page(rolagem, Gtk.Label(label=rotulo))
         sys.path.insert(0, "/usr/lib/voidbr")
+        # modo de configuração (VoidBR / Padrão / Usuário) e perfis: vêm do voidbr-utils
+        try:
+            import voidbr_modo_ui
+            self.modo_ui = voidbr_modo_ui
+        except ImportError:
+            self.modo_ui = None  # voidbr-utils antigo: o app segue sem o modo
+        self.modo_pendente = None
         # aba "Idioma e região": vem do voidbr-utils (só aparece se ele estiver instalado);
         # cada parte tem o próprio botão, o ✅ Aplicar daqui não mexe nela
         try:
@@ -999,6 +1013,10 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         self.b_aplicar = Gtk.Button(label=_("✅ Aplicar"))
         self.b_aplicar.add_css_class("botao-verde")
         self.b_aplicar.connect("clicked", self.ao_clicar_aplicar)
+        if self.modo_ui:
+            linha.append(self.modo_ui.criar_botao_usuario(self, "Enlightenment", self.ao_mudar_modo))
+            if hasattr(self.modo_ui, "criar_botao_perfis"):  # voidbr-utils antigo não tem
+                linha.append(self.modo_ui.criar_botao_perfis(self, self.ao_mudar_modo))
         for b in (b_e, b_voidbr, self.b_aplicar):
             linha.append(b)
         caixa.append(linha)
@@ -1278,7 +1296,14 @@ class JanelaTweaks(Gtk.ApplicationWindow):
             self.status(_("✔ Perfil atual: %s — o Enlightenment não está rodando: as mudanças "
                           "valem no próximo login.") % perfil_atual())
 
+    def ao_mudar_modo(self, texto):
+        # botões "👤 Usuário" e "🗂️ Perfis": a configuração pode ter mudado
+        self.recarregar()
+        self.status(texto)
+
     def status(self, texto):
+        if self.modo_ui:
+            texto = "%s\n%s" % (texto, self.modo_ui.texto_status("Enlightenment"))
         self.label_status.set_text(texto)
         return False
 
@@ -1317,6 +1342,13 @@ class JanelaTweaks(Gtk.ApplicationWindow):
                 return
         except GLib.Error:
             return
+        # marca o modo ANTES de restaurar (ao sair do modo Usuário, o voidbr-modo
+        # guarda a configuração dele, que ainda está intacta)
+        if self.modo_ui:
+            ok, msg = self.modo_ui.marcar("voidbr" if base == PERFIL_VOIDBR else "padrao")
+            if not ok:
+                self.status("⚠️ " + msg)
+                return
         for b in (self.b_aplicar, *self.b_restaurar):
             b.set_sensitive(False)
 
