@@ -3,7 +3,7 @@
 #
 #   voidbr-enlightenment-tweaks
 #   Created: dom 08 nov 2026 15:30:00 -04
-#   Altered: ter 15 dez 2026 12:54:18 -04
+#   Altered: qua 16 dez 2026 00:28:54 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -41,6 +41,13 @@
 #     barra de status.
 #     Os botões de padrão marcam o modo antes de restaurar (ao sair do modo
 #     Usuário, a configuração dele é guardada).
+#   - v2.0 (2026-12-16): As mesmas abas dos outros voidbr-*-tweaks (dentro do que o
+#     Enlightenment deixa ajustar): 🪟 Janelas (foco segue o mouse, levantar ao
+#     passar o mouse, resistência nas bordas), ⌨️ Teclado, mouse e touchpad
+#     (repetição das teclas, toque para clicar, rolagem natural, ignorar a palma da
+#     mão e velocidade) e 🗂️ Áreas de trabalho (colunas, linhas, dar a volta e
+#     trocar de área arrastando a janela até a borda). Tudo no e.cfg do perfil,
+#     como o resto do app.
 #
 #   Redistribution and use in source and binary forms, with or without
 #   modification, are permitted provided that the following conditions
@@ -107,7 +114,7 @@ _ = gettext.gettext
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk, GLib, Gio
 
-VERSAO = "1.8"
+VERSAO = "2.0"
 APP_ID = "org.voidbr.EnlightenmentTweaks"
 
 HOME = os.path.expanduser("~")
@@ -138,6 +145,26 @@ ESTILOS = [
 ]
 # E_Gadcon_Orient: LEFT=3 RIGHT=4 TOP=5 BOTTOM=6
 POSICOES = [(6, _("Embaixo")), (5, _("Em cima")), (3, _("À esquerda")), (4, _("À direita"))]
+FOCOS = [(0, _("Só ao clicar")), (2, _("Ao passar o mouse sobre a janela")),
+         (1, _("Sempre a janela sob o mouse"))]
+# chave do app -> (chave no e.cfg, tipo, padrão do E quando falta: e_config.c)
+CHAVES_E = {"foco": ("focus_policy", "int", 0),
+            "levantar": ("use_auto_raise", "int", 0),
+            "resistir": ("use_resist", "int", 1),
+            "repeticao": ("keyboard.repeat_rate", "int", 25),
+            "atraso": ("keyboard.repeat_delay", "int", 400),
+            "toque": ("touch_tap_to_click", "uchar", 0),
+            "natural": ("touch_natural_scroll", "uchar", 0),
+            "palma": ("touch_palm_detect", "uchar", 1),
+            "velocidade": ("touch_accel", "double", 0.0),
+            "natural_mouse": ("mouse_natural_scroll", "uchar", 0),
+            "velocidade_mouse": ("mouse_accel", "double", 0.0),
+            "areas_x": ("zone_desks_x_count", "int", 1),
+            "areas_y": ("zone_desks_y_count", "int", 1),
+            "areas_volta": ("desk_flip_wrap", "int", 0),
+            "areas_borda": ("edge_flip_dragging", "int", 1)}
+BOOLS_E = {"levantar", "resistir", "toque", "natural", "palma", "natural_mouse",
+           "areas_volta", "areas_borda"}
 
 # módulos mostrados (nome, título, dica); só aparecem os instalados
 MODULOS = [
@@ -651,6 +678,15 @@ def valores_de(e_cfg, e_comp, elm_cfg):
         "vsync": bool(topo_ler(comp, "vsync", 0)),
         "modulos": {m: False for m, *_ in MODULOS},
     }
+    for k, (chave, tipo, padrao) in CHAVES_E.items():
+        val = topo_ler(e, chave, padrao)
+        if k in BOOLS_E:
+            val = bool(val)
+        elif tipo == "double":
+            val = round(float(val), 1)
+        else:
+            val = int(val)
+        v[k] = val
     v["modulos"].update({m: on for m, on in modulos_ler(e).items() if m in v["modulos"]})
     v["_atalhos"] = atalhos_super(eet_ler(os.path.join(os.path.dirname(e_cfg), "e_bindings.cfg")))
     return v
@@ -767,7 +803,13 @@ NOMES = {"estilo": _("estilo da barra"), "posicao": _("posição da barra"), "ta
          "ajustar": _("largura da barra"), "esconder": _("esconder a barra"), "paleta": _("paleta"),
          "icones": _("ícones"), "gtk_tema": _("tema GTK"), "escala": _("escala"), "papel": _("papel de parede"),
          "vsync": "vsync", "modulos": _("módulos"), "dock_tamanho": _("tamanho do dock"),
-         "dock_esconder": _("esconder o dock")}
+         "dock_esconder": _("esconder o dock"), "foco": _("foco segue o mouse"),
+         "levantar": _("levantar ao passar o mouse"), "resistir": _("resistência nas bordas"),
+         "repeticao": _("teclado"), "atraso": _("teclado"), "toque": _("touchpad"),
+         "natural": _("touchpad"), "palma": _("touchpad"), "velocidade": _("touchpad"),
+         "natural_mouse": _("mouse"), "velocidade_mouse": _("mouse"),
+         "areas_x": _("áreas de trabalho"), "areas_y": _("áreas de trabalho"),
+         "areas_volta": _("áreas de trabalho"), "areas_borda": _("áreas de trabalho")}
 
 
 def aplicar(v, antes, progresso=lambda _t: None):
@@ -829,6 +871,9 @@ def aplicar(v, antes, progresso=lambda _t: None):
     for m, ligado in v["modulos"].items():
         if m in modulos_instalados() or not ligado:
             e = modulos_gravar(e, m, ligado)
+    for k, (chave, tipo, _padrao) in CHAVES_E.items():
+        if k in mudou:
+            e = topo_gravar(e, chave, tipo, int(v[k]) if k in BOOLS_E else v[k])
     eet_gravar(e_cfg, e)
 
     if v["modulos"].get("tiling") and not antes["modulos"].get("tiling"):
@@ -853,7 +898,7 @@ def aplicar(v, antes, progresso=lambda _t: None):
     if rodando:
         progresso(_("🔄 Reiniciando o Enlightenment…"))
         e_dbus("Profile", "Set", GLib.Variant("(s)", (destino,)), timeout=5000)
-    return [NOMES[k] for k in mudou]
+    return list(dict.fromkeys(NOMES[k] for k in mudou))
 
 
 # ---------------------------------------------------------------------------
@@ -935,17 +980,22 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         titulo = Gtk.Label(label="🛠️ VoidBR Enlightenment Tweaks", xalign=0)
         titulo.add_css_class("titulo-app")
         caixa.append(titulo)
-        sub = Gtk.Label(label=_("Barra em ilha, aparência, papel de parede, módulos e atalhos"),
-                        xalign=0)
+        sub = Gtk.Label(label=_("Barra em ilha, janelas, aparência, papel de parede, teclado, "
+                                "áreas de trabalho, módulos e atalhos"), xalign=0, wrap=True)
         sub.add_css_class("subtitulo")
         caixa.append(sub)
 
         self.abas = Gtk.Notebook()
         self.abas.set_vexpand(True)
         self.indice_aba = {}
+        self.abas.set_scrollable(True)
         for chave, rotulo, fabrica in (("barra", _("🧱 Barra"), self._aba_barra),
+                                       ("janelas", _("🪟 Janelas"), self._aba_janelas),
                                        ("aparencia", _("🎨 Aparência"), self._aba_aparencia),
                                        ("papel", _("🖼️ Papel de parede"), self._aba_papel),
+                                       ("teclado", _("⌨️ Teclado, mouse e touchpad"),
+                                        self._aba_teclado),
+                                       ("areas", _("🗂️ Áreas de trabalho"), self._aba_areas),
                                        ("modulos", _("🧩 Módulos e atalhos"), self._aba_modulos)):
             rolagem = Gtk.ScrolledWindow(hscrollbar_policy=Gtk.PolicyType.NEVER)
             rolagem.set_child(fabrica())
@@ -1084,6 +1134,8 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         esc.set_draw_value(False)
         val = Gtk.Label(xalign=1, width_chars=6)
         esc.connect("value-changed", lambda e: val.set_text(f"{int(e.get_value())}{sufixo}"))
+        # o rótulo já nasce com o valor: no mínimo, set_value() não dispara o sinal
+        val.set_text(f"{int(esc.get_value())}{sufixo}")
         g.attach(esc, 1, g._linha, 1, 1)
         g.attach(val, 2, g._linha, 1, 1)
         self._avanca(g, dica)
@@ -1121,6 +1173,51 @@ class JanelaTweaks(Gtk.ApplicationWindow):
                                            _("Os ícones crescem junto; 8 px são o espaço até a borda."))
         self.w_dock_esconder = self._chave(g, _("Esconder o dock sozinho"),
                                            _("O dock some e volta quando o mouse encosta embaixo."))
+        return g
+
+    def _aba_janelas(self):
+        g = self._grade(_("Foco"))
+        self.w_foco = self._lista(g, _("Foco segue o mouse"), FOCOS,
+                                  _("qual janela recebe o teclado"))
+        self.w_levantar = self._chave(g, _("Levantar a janela ao passar o mouse"),
+                                      _("A janela sob o mouse vem para a frente depois de meio "
+                                        "segundo."))
+        self._secao(g, _("Mover"))
+        self.w_resistir = self._chave(g, _("Resistência nas bordas"),
+                                      _("A janela para um pouco ao encostar na borda da tela e em "
+                                        "outras janelas, para alinhar fácil."))
+        return g
+
+    def _aba_teclado(self):
+        g = self._grade(_("Teclado"))
+        self._aviso(g, _("ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela "
+                         "de login: troque na aba 🌐 Idioma e região."))
+        self.w_repeticao = self._escala(g, _("Velocidade de repetição"), 10, 60, 1, "/s",
+                                        _("Quantas vezes por segundo a tecla segurada se repete."))
+        self.w_atraso = self._escala(g, _("Espera antes de repetir"), 150, 1000, 10, " ms")
+        self._secao(g, _("Touchpad"))
+        self.w_toque = self._chave(g, _("Toque para clicar"))
+        self.w_natural = self._chave(g, _("Rolagem natural"),
+                                     _("O conteúdo acompanha os dedos, como no celular."))
+        self.w_palma = self._chave(g, _("Ignorar a palma da mão"),
+                                   _("Evita clique sem querer com a palma da mão."))
+        self.w_velocidade = self._escala(g, _("Velocidade do ponteiro"), -10, 10, 1, "",
+                                         _("0 é o padrão."))
+        self._secao(g, _("Mouse"))
+        self.w_natural_mouse = self._chave(g, _("Rolagem natural"))
+        self.w_velocidade_mouse = self._escala(g, _("Velocidade do ponteiro"), -10, 10, 1, "",
+                                               _("0 é o padrão."))
+        return g
+
+    def _aba_areas(self):
+        g = self._grade(_("Áreas de trabalho"))
+        self.w_areas_x = self._escala(g, _("Colunas"), 1, 12, 1, "",
+                                      _("Quantas áreas lado a lado em cada monitor."))
+        self.w_areas_y = self._escala(g, _("Linhas"), 1, 6, 1, "",
+                                      _("1 linha: todas as áreas numa fila só."))
+        self.w_areas_volta = self._chave(g, _("Dar a volta"),
+                                         _("Depois da última área vem a primeira."))
+        self.w_areas_borda = self._chave(g, _("Trocar de área arrastando a janela até a borda"))
         return g
 
     def _aba_aparencia(self):
@@ -1212,6 +1309,13 @@ class JanelaTweaks(Gtk.ApplicationWindow):
             _escolha(self.w_papel, self.op_papel, v["papel"])
         for m, sw in self.w_mod.items():
             sw.set_active(v["modulos"].get(m, False))
+        _escolha(self.w_foco, FOCOS, v["foco"])
+        for k in BOOLS_E:
+            getattr(self, "w_" + k).set_active(v[k])
+        for k in ("repeticao", "atraso", "areas_x", "areas_y"):
+            getattr(self, "w_" + k).set_value(v[k])
+        self.w_velocidade.set_value(round(v["velocidade"] * 10))
+        self.w_velocidade_mouse.set_value(round(v["velocidade_mouse"] * 10))
         if not manter_atalhos:
             self._mostrar_atalhos(v.get("_atalhos", []))
 
@@ -1234,6 +1338,12 @@ class JanelaTweaks(Gtk.ApplicationWindow):
             "modulos": dict(self.antes["modulos"]),
         }
         v["modulos"].update({m: sw.get_active() for m, sw in self.w_mod.items()})
+        v["foco"] = self._valor_dd(self.w_foco)
+        v.update({k: getattr(self, "w_" + k).get_active() for k in BOOLS_E})
+        v.update({k: int(getattr(self, "w_" + k).get_value())
+                  for k in ("repeticao", "atraso", "areas_x", "areas_y")})
+        v["velocidade"] = round(self.w_velocidade.get_value() / 10, 1)
+        v["velocidade_mouse"] = round(self.w_velocidade_mouse.get_value() / 10, 1)
         return v
 
     # ----- mudanças feitas fora do app -----
@@ -1457,8 +1567,8 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         sobre = Gtk.AboutDialog(transient_for=self, modal=True)
         sobre.set_program_name("VoidBR Enlightenment Tweaks")
         sobre.set_version(VERSAO)
-        sobre.set_comments(_("Ajustes do Enlightenment do VoidBR:\nbarra em ilha, aparência, papel "
-                           "de parede,\nmódulos e atalhos."))
+        sobre.set_comments(_("Ajustes do Enlightenment do VoidBR:\nbarra em ilha, janelas, aparência,\n"
+                             "papel de parede, teclado, áreas de trabalho,\nmódulos e atalhos."))
         sobre.set_authors(["Vilmar Catafesta <vcatafesta@gmail.com>"])
         sobre.set_copyright("© 2026 Vilmar Catafesta")
         sobre.set_website("https://voidbr.org")
@@ -1486,7 +1596,7 @@ def main():
         print(f"voidbr-enlightenment-tweaks {VERSAO}")
         return 0
     if "--help" in args or "-h" in args:
-        print("Uso: voidbr-enlightenment-tweaks [--aba barra|aparencia|papel|modulos|regiao|login]\n"
+        print("Uso: voidbr-enlightenment-tweaks [--aba barra|janelas|aparencia|papel|teclado|areas|modulos|regiao|login]\n"
               "                                   [--padrao-voidbr | --padrao-enlightenment]")
         return 0
     if not shutil.which("eet"):
