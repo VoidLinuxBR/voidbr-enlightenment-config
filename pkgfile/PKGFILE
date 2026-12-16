@@ -12,7 +12,9 @@ url="https://github.com/voidlinuxbr/${pkgname}"
 source=("git+${url}.git")
 md5sums=('SKIP')
 makedepends=()
-depends=()
+depends=(
+  voidbr-utils # voidbr-copy-skel-inc, voidbr-modo e aba Idioma e região do Tweaks
+)
 backup=()
 
 package() {
